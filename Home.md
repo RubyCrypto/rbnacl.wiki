@@ -1,4 +1,5 @@
-## Easier-to-Use Features
+## Easier-to-Use Features*
+* *Crypto is still really, really, really, really, really hard*
 
 ### Secret-key Encryption
 * [[Crypto::SecretBox]]: Authenticated secret-key encryption
