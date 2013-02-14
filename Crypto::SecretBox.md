@@ -1,0 +1,47 @@
+Think of SecretBox like a safe: you can put information inside of
+it, and anyone with the combination can open it.  Also, like any
+high security safe, any attempts to tamper with the safe or its
+contents will be detected.
+
+``` ruby
+# generate a secret key (or perhaps use scrypt or PBKDF2)
+key = Crypto::Random.random_bytes(Crypto::SecretBox::KEYBYTES)
+
+# initialize the box
+crypto_secret_box = Crypto::SecretBox.new(key)
+
+# encrypt a message using the box.
+# First, make a nonce.  One simple strategy is to use 24 random bytes.
+# The nonce isn't secret, and can be sent with the ciphertext.
+nonce = Crypto::Random.random_bytes(24)
+message = "..."
+ciphertext = crypto_secret_box.box(nonce, message)
+#=> "..." # string of random looking bytes, 16 bytes longer than message.
+# The extra 16-bytes are the authenticator
+
+# decrypt a message
+# NB: Same nonce used here.
+decrypted_message = crypto_secret_box.open(nonce, ciphertext)
+#=> "..."
+
+# But if the ciphertext has been tampered with:
+crypto_secret_box.open(nonce, corrupted_ciphertext)
+#=> Crypto::CryptoError exception is raised.
+# Chosen ciphertext attacks are prevented by authentication and constant-time comparisons
+```
+
+## Important Usage Notes
+
+* **What the algorithm does for you**: ensures data is kept confidential and
+  that it cannot be undetectably modified by an attacker
+* **What the algorithm expects from you**: a secret key which must be kept
+  confidential, and a unique ("nonce") value each time the SecretBox function
+  is used. The SecretBox function must never ever be called with the same
+  key:nonce pair!
+* **What happens if you reuse a nonce**: ALL IS LOST! complete loss of the
+  confidentiality of your data (provided nonces are reused with the same key).
+  Do ***NOT*** let this happen or you are breaking the security of your system
+
+## Algorithm details:
+* **Encryption**: XSalsa20 stream cipher
+* **Authentication**: Poly1305 one-time MAC
