@@ -1,6 +1,4 @@
 ## Easier-to-Use Features*
-* *Crypto is still really, really, really, really, really hard*
-
 ### Secret-key Encryption
 * [[Crypto::SecretBox]]: Authenticated secret-key encryption
 
@@ -17,3 +15,4 @@
 
 * [[Crypto::Point]]: Raw access to NaCl's Curve25519 public-key system
 
+*NOTE: crypto is really, really, really, really, really hard
