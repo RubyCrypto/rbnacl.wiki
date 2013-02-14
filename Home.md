@@ -15,4 +15,4 @@
 
 * [[Crypto::Point]]: Raw access to NaCl's Curve25519 public-key system
 
-*NOTE: **crypto is really, really, really, really, really hard**
+*NOTE: crypto is really, really, really, really, really hard
