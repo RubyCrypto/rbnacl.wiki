@@ -5,12 +5,12 @@
 RbNaCl provides direct access to the high-speed elliptic curve cryptography
 available in NaCl (called Curve25519) via the `Crypto::Point` API.
 Crypto::Point is an API for performing scalar multiplication, i.e. adding
-a point on an [Edwards curve][edwards] to itself a given number of times.
+a point on a [twisted Edwards curve][edwards] to itself a given number of times.
 This operation can be done relatively quickly, however the inverse operation,
 finding a [discrete logarithm][discretelogarithm], is much harder to compute.
 This asymmetry forms the basis of Curve25519's public key cryptography.
 
-[edwards]: http://en.wikipedia.org/wiki/Edwards_curve
+[edwards]: http://en.wikipedia.org/wiki/Twisted_Edwards_curve
 [discretelogarithm]: http://en.wikipedia.org/wiki/Discrete_logarithm
 
 All scalar multiplication operations in NaCl start from a reference base
