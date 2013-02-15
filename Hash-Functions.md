@@ -1,5 +1,3 @@
-### Hash functions
-
 Cryptographic hash functions compute a fixed length string, the message digest.
 Even a small change in the input data should produce a large change in the
 digest, and it is 'very difficult' to create two messages with the same digest.
@@ -7,6 +5,10 @@ digest, and it is 'very difficult' to create two messages with the same digest.
 A cryptographic hash can be used for checking the integrity of data, but there
 is no secret involved in the hashing, so anyone can create the hash of a given
 message.
+
+![Hash function diagram](http://i.imgur.com/4zsybsJ.png)
+
+## Code Example
 
 ``` ruby
 # compute the SHA-256 digest of the message.
