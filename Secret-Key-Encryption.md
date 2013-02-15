@@ -1,4 +1,4 @@
-Crypto::SecretBox provides **authenticated secret-key encryption**.
+`Crypto::SecretBox` provides **authenticated secret-key encryption**.
 
 Think of SecretBox like a safe: you can put information inside of
 it, and anyone with the combination can open it.  Also, like any
