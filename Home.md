@@ -14,15 +14,12 @@ Box works similarly to GPG: anyone can publish a public key, and if you have som
 * [[Crypto::PrivateKey]]: Private keys for [[Crypto::Box]]
 * [[Crypto::PublicKey]]: Public keys for [[Crypto::Box]]
 
-### Digital Signatures
+### [[Digital Signatures]]
 
 In the real world, signatures help uniquely identify people because
 everyone's signature is unique. Digital signatures work similarly in
 that they are unique to holders of a private key, but unlike real
-world signatures, digital signatures are unforgable.
-
-* [[Crypto::SigningKey]]: Create digital signatures
-* [[Crypto::VerifyKey]]: Verify digital signatures
+world signatures, digital signatures are unforgeable.
 
 ## Power User Features
 
