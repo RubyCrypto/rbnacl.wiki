@@ -67,6 +67,4 @@ Bob can likewise compute the same shared secret with:
 shared_secret = Crypto::Point.new(alice_public_key).mult(bob_private_key)
 ```
 
-Together Alice and Bob have now set up a shared secret that can be used
-to set up a session key (e.g. by combining the shared secret value and an
-agreed upon nonce using an algorithm like HKDF)
+Together Alice and Bob have now set up a shared secret that can be used for whatever further cryptographic operations they'd like to perform.
