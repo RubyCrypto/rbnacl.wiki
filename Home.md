@@ -11,8 +11,8 @@ it, and anyone with the combination can open it.
 Box works similarly to GPG: anyone can publish a public key, and if you have someone's public key, you can put messages into the box, but once closed, only the holder of the private key can open it. 
 
 * **Crypto::Box**: Authenticated public-key encryption
-* **Crypto::PrivateKey**: Private keys for [[Crypto::Box]]
-* **Crypto::PublicKey**: Public keys for [[Crypto::Box]]
+* **Crypto::PrivateKey**: Private keys for Crypto::Box
+* **Crypto::PublicKey**: Public keys for Crypto::Box
 
 ### [[Digital Signatures]]
 
