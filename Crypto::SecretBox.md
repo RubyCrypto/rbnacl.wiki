@@ -46,6 +46,6 @@ crypto_secret_box.open(nonce, corrupted_ciphertext)
   confidentiality of your data (provided nonces are reused with the same key).
   Do ***NOT*** let this happen or you are breaking the security of your system
 
-## Algorithm details:
-* **Encryption**: XSalsa20 stream cipher
-* **Authentication**: Poly1305 one-time MAC
+## Algorithm details
+* **Encryption**: [XSalsa20 stream cipher](http://en.wikipedia.org/wiki/Salsa20)
+* **Authentication**: [Poly1305 MAC](http://en.wikipedia.org/wiki/Poly1305-AES)
