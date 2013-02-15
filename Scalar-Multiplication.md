@@ -67,4 +67,4 @@ Bob can likewise compute the same shared secret with:
 shared_secret = Crypto::Point.new(alice_public_key).mult(bob_private_key)
 ```
 
-Together Alice and Bob have now set up a shared secret that can be used for whatever further cryptographic operations they'd like to perform.
+Together Alice and Bob have now set up a shared secret that can be used for whatever further cryptographic operations they'd like to perform. NaCl uses this shared secret to derive the symmetric key for performing [XSalsa20 encryption](http://en.wikipedia.org/wiki/Salsa20) when you use `Crypto::Box`.
