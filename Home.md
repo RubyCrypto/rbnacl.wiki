@@ -4,7 +4,7 @@
 Think of SecretBox like a safe: you can put information inside of
 it, and anyone with the combination can open it.
 
-* [[Crypto::SecretBox]]: Authenticated secret-key encryption
+* Crypto::SecretBox: Authenticated secret-key encryption
 
 ### Public-key Encryption
 
