@@ -24,6 +24,10 @@ world signatures, digital signatures are unforgeable.
 * **Crypto::SigningKey**: Create digital signatures
 * **Crypto::VerifyKey**: Verify digital signatures
 
+### [[Hash Functions]]
+
+Cryptographic hash functions compute a secure, fixed-length output from an arbitrarily long input. These functions are designed to keep the actual data being hashed confidential.
+
 ## Power User Cryptography
 
 ### [[Scalar Multiplication]]
