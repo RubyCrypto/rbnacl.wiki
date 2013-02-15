@@ -43,7 +43,7 @@ class HexEncoder < Crypto::Encoder
 end
 ```
 
-#### Base32 support
+## Base32 support
 
 Base32 encoding is pretty neat! It's relatively compact, easy on the eyes,
 and URL-safe! A serialized Base32 key looks like this:
