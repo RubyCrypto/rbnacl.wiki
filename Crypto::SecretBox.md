@@ -1,7 +1,11 @@
+Crypto::SecretBox provides **authenticated secret-key encryption**.
+
 Think of SecretBox like a safe: you can put information inside of
 it, and anyone with the combination can open it.  Also, like any
 high security safe, any attempts to tamper with the safe or its
 contents will be detected.
+
+## Code Example
 
 ``` ruby
 # generate a secret key (or perhaps use scrypt or PBKDF2)
