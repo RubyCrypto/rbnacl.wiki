@@ -58,8 +58,8 @@ verify_key.verify!(message, signature, :hex)
   in the selected hash function.
 
 #### Algorithm details:
-* **Public Keys**: Curve25519 elliptic curves
-* **Signatures**: Ed25519 signature system
+* **Public Keys**: [Curve25519 high-speed elliptic curve cryptography](http://cr.yp.to/ecdh.html)
+* **Signatures**: [Ed25519 digital signature system](http://ed25519.cr.yp.to/)
 
 #### Algorithm diagram (Ed25519):
 
