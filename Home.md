@@ -21,6 +21,9 @@ everyone's signature is unique. Digital signatures work similarly in
 that they are unique to holders of a private key, but unlike real
 world signatures, digital signatures are unforgeable.
 
+* Crypto::SigningKey: Create digital signatures
+* Crypto::VerifyKey: Verify digital signatures
+
 ## Power User Features
 
 * [[Crypto::Point]]: Raw access to NaCl's Curve25519 public-key system
