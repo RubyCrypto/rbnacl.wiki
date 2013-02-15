@@ -36,4 +36,11 @@ world signatures, digital signatures are unforgeable.
 
 RbNaCl supports serializing keys and other values in a variety of different formats, including hex, base32, and base64.
 
+### [[Utilities]]
+
+Miscellaneous features which can be used in conjunction with the cryptographic features:
+
+* Random number generation
+* Constant-time string comparison
+
 *NOTE: crypto is really, really, really, really, really hard
