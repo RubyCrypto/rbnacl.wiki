@@ -26,7 +26,7 @@ world signatures, digital signatures are unforgeable.
 
 ## Power User Features
 
-### [[Elliptic Curve Cryptography]]
+### [[Scalar Multiplication]]
 
 * **Crypto::Point**: Raw access to NaCl's Curve25519 public-key system
 
