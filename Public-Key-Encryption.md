@@ -1,4 +1,4 @@
-Crypto::Box provides **authenticated public-key encryption**
+`Crypto::Box` provides **authenticated public-key encryption**
 
 Imagine there's something valuable Alice want shipped to here and she wants to
 make sure it arrives securely (i.e. hasn't been opened or tampered with) and
