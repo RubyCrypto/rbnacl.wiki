@@ -32,7 +32,7 @@ Authenticators are the symmetric equivalent to digital signatures: anyone who kn
 
 Cryptographic hash functions compute a secure, fixed-length output from an arbitrarily long input. These functions are designed to keep the actual data being hashed confidential.
 
-## Power User Cryptography
+## Power-User Cryptography
 
 ### [[Scalar Multiplication]]
 
