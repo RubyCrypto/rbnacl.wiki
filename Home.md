@@ -28,11 +28,11 @@ world signatures, digital signatures are unforgeable.
 
 ### [[Scalar Multiplication]]
 
-* **Crypto::Point**: Raw access to NaCl's Curve25519 public-key system
+* **Crypto::Point**: Raw access to NaCl's Curve25519 elliptic curve cryptography
 
 ## Support Features
 
-### [[Encoding System]]
+### [[Encoding System|Encoders]]
 
 RbNaCl supports serializing keys and other values in a variety of different formats, including hex, base32, and base64.
 
