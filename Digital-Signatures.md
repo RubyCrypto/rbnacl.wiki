@@ -8,7 +8,7 @@ use your private signing key to sign messages. Others who have your
 public key can then use it to validate that your messages are actually
 authentic.
 
-#### Signer's perspective (Crypto::SigningKey):
+### Signer's perspective (Crypto::SigningKey):
 
 ```ruby
 # Generate a new random signing key
@@ -26,7 +26,7 @@ verify_key = signing_key.verify_key
 verify_key.to_s(:hex)
 ```
 
-#### Verifier's perspective (Crypto::VerifyKey):
+### Verifier's perspective (Crypto::VerifyKey):
 
 ```ruby
 # Create a VerifyKey object from a hex serialized public key
@@ -37,7 +37,7 @@ verify_key = Crypto::VerifyKey.new(verify_key_hex, :hex)
 verify_key.verify!(message, signature, :hex)
 ```
 
-#### Algorithm features:
+## Algorithm features:
 
 * **Small keys**: Ed25519 keys are only 256-bits (32 bytes), making them
   small enough to easily copy around. Ed25519 also allows the public key
@@ -57,10 +57,10 @@ verify_key.verify!(message, signature, :hex)
   system. This adds a layer of defense against the possibility of weakness
   in the selected hash function.
 
-#### Algorithm details:
+## Algorithm details:
 * **Public Keys**: [Curve25519 high-speed elliptic curve cryptography](http://cr.yp.to/ecdh.html)
 * **Signatures**: [Ed25519 digital signature system](http://ed25519.cr.yp.to/)
 
-#### Algorithm diagram (Ed25519):
+## Algorithm diagram (Ed25519):
 
 ![Ed25519 Diagram](https://raw.github.com/cryptosphere/rbnacl/master/ed25519.png)
