@@ -76,4 +76,4 @@ crypto_box.open(nonce, corrupted_ciphertext)
 ## Algorithm details
 * **Encryption**: [XSalsa20 stream cipher](http://en.wikipedia.org/wiki/Salsa20)
 * **Authentication**: [Poly1305 MAC](http://en.wikipedia.org/wiki/Poly1305-AES)
-* **Public Keys**: [Curve25519 elliptic curve cryptography](http://cr.yp.to/ecdh.html)
+* **Public Keys**: [Curve25519 high-speed elliptic curve cryptography](http://cr.yp.to/ecdh.html)
