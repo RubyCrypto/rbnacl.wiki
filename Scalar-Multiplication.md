@@ -32,7 +32,7 @@ Note that every public key in NaCl is a point on an elliptic curve, calculated b
 
 ## Diffie-Hellman
 
-**Note:** this functionality is already provided at a high level using the `Crypto::Box` class.  That class also provides a mechanism for exchanging encrypted and authenticated messages.
+**Note:** this functionality is already provided at a high level using the [[Crypto::Box|Public Key Encryption]] class.  That class also provides a mechanism for exchanging encrypted and authenticated messages.
 
 The scalar multiplication function can be used as part of a [Diffie-Hellman](http://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange) key exchange in which a shared secret computed from an exchange of public keys.
 
