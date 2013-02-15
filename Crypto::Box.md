@@ -75,7 +75,7 @@ crypto_box.open(nonce, corrupted_ciphertext)
 # Chosen ciphertext attacks are prevented by authentication and constant-time comparisons
 ```
 
-## Algorithm details:
-* **Encryption**: XSalsa20 stream cipher
-* **Authentication**: Poly1305 one-time MAC
-* **Public Keys**: Curve25519 elliptic curves
+## Algorithm details
+* **Encryption**: [XSalsa20 stream cipher](http://en.wikipedia.org/wiki/Salsa20)
+* **Authentication**: [Poly1305 MAC](http://en.wikipedia.org/wiki/Poly1305-AES)
+* **Public Keys**: [Curve25519 elliptic curve cryptography](http://cr.yp.to/ecdh.html)
