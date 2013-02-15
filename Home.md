@@ -1,12 +1,12 @@
 ## Easier-to-Use Cryptography*
-### [[Secret-key Encryption|Secret Key Encryption]]
+### [[Secret-key Encryption]]
 
 Think of SecretBox like a safe: you can put information inside of
 it, and anyone with the combination can open it.
 
 * **Crypto::SecretBox**: Authenticated secret-key encryption
 
-### [[Public-key Encryption|Public Key Encryption]]
+### [[Public-key Encryption]]
 
 Box works similarly to GPG: anyone can publish a public key, and if you have someone's public key, you can put messages into the box, but once closed, only the holder of the private key can open it. 
 
