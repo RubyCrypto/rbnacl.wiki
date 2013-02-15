@@ -27,6 +27,19 @@ from Bob, it's a forgery.
 This bidirectional guarantee around identity is known as
 [mutual authentication](http://en.wikipedia.org/wiki/Mutual_authentication).
 
+## Important Usage Notes
+
+* **What the algorithm does for you**: ensures data is kept confidential and
+  has not been forged (i.e. actually originated from the sender's public key),
+  but can only be decrypted by the recipient's private key.
+* **What the algorithm expects from you**: a private key which must be kept
+  confidential, a public key from someone else and a unique ("nonce") value each
+  time the Box function is used by **either** party. The Box function must never
+  ever be called with the same key:nonce pair!
+* **What happens if you reuse a nonce**: ALL IS LOST! complete loss of the
+  confidentiality of your data (provided nonces are reused with the same key).
+  Do ***NOT*** let this happen or you are breaking the security of your system.
+
 ## Code Example
 
 ``` ruby
@@ -61,19 +74,6 @@ crypto_box.open(nonce, corrupted_ciphertext)
 #=> Crypto::CryptoError exception is raised.
 # Chosen ciphertext attacks are prevented by authentication and constant-time comparisons
 ```
-
-## Important Usage Notes
-
-* **What the algorithm does for you**: ensures data is kept confidential and
-  that it cannot be undetectably modified by an attacker, but can be decrypted
-  by both of the private key holders.
-* **What the algorithm expects from you**: a private key which must be kept
-  confidential, a public key from someone else and a unique ("nonce") value each
-  time the Box function is used by **either** party. The Box function must never
-  ever be called with the same key:nonce pair!
-* **What happens if you reuse a nonce**: ALL IS LOST! complete loss of the
-  confidentiality of your data (provided nonces are reused with the same key).
-  Do ***NOT*** let this happen or you are breaking the security of your system.
 
 ## Algorithm details:
 * **Encryption**: XSalsa20 stream cipher
