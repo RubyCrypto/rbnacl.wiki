@@ -1,4 +1,4 @@
-## Easier-to-Use Features*
+## Easier-to-Use Cryptography*
 ### [[Secret-key Encryption|Secret Key Encryption]]
 
 Think of SecretBox like a safe: you can put information inside of
@@ -24,10 +24,16 @@ world signatures, digital signatures are unforgeable.
 * **Crypto::SigningKey**: Create digital signatures
 * **Crypto::VerifyKey**: Verify digital signatures
 
-## Power User Features
+## Power User Cryptography
 
 ### [[Scalar Multiplication]]
 
 * **Crypto::Point**: Raw access to NaCl's Curve25519 public-key system
+
+## Support Features
+
+### [[Encoding System]]
+
+RbNaCl supports serializing keys and other values in a variety of different formats, including hex, base32, and base64.
 
 *NOTE: crypto is really, really, really, really, really hard
