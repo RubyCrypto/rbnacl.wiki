@@ -34,6 +34,10 @@ Cryptographic hash functions compute a secure, fixed-length output from an arbit
 
 * **Crypto::Point**: Raw access to NaCl's Curve25519 elliptic curve cryptography
 
+### [[One-time Authentication]]
+
+* Raw access to the Poly1305 one-time MAC function used by **Crypto::Box** and **Crypto::SecretBox** to authenticate messages
+
 ## Support Features
 
 ### [[Encoding System|Encoders]]
