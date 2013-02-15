@@ -1,7 +1,5 @@
 Crypto::Box provides **authenticated public-key encryption**
 
-## Story of the Box
-
 Imagine there's something valuable Alice want shipped to here and she wants to
 make sure it arrives securely (i.e. hasn't been opened or tampered with) and
 that it's not a forgery (i.e. it's actually from the sender she's expecting)
