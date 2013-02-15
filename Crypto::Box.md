@@ -27,7 +27,7 @@ from Bob, it's a forgery.
 This bidirectional guarantee around identity is known as
 [mutual authentication](http://en.wikipedia.org/wiki/Mutual_authentication).
 
-[mutualauth]: http://en.wikipedia.org/wiki/Mutual_authentication
+## Code Example
 
 ``` ruby
 # generate a private key
