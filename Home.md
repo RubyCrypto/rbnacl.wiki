@@ -1,4 +1,4 @@
-* [[Frequently Asked Questions]] about RbNaCl
+[[Frequently Asked Questions]] about RbNaCl
 
 ## Easier-to-Use Cryptography*
 ### [[Secret-key Encryption]]
