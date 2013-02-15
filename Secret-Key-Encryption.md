@@ -15,12 +15,12 @@ contents will be detected.
   key:nonce pair!
 * **What happens if you reuse a nonce**: ALL IS LOST! complete loss of the
   confidentiality of your data (provided nonces are reused with the same key).
-  Do ***NOT*** let this happen or you are breaking the security of your system
+  Do ***NOT*** let this happen or you are breaking the security of your system.
 
 ## Code Example
 
 ``` ruby
-# generate a secret key (or perhaps use scrypt or PBKDF2)
+# generate a random secret key (or perhaps use scrypt or PBKDF2)
 key = Crypto::Random.random_bytes(Crypto::SecretBox::KEYBYTES)
 
 # initialize the box
