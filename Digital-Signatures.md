@@ -8,6 +8,8 @@ use your private signing key to sign messages. Others who have your
 public key can then use it to validate that your messages are actually
 authentic.
 
+## Code Example
+
 ### Signer's perspective (Crypto::SigningKey):
 
 ```ruby
