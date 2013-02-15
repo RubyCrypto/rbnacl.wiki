@@ -23,7 +23,7 @@ Crypto::Point.base
 There are a few interesting use cases you may consider using the scalar
 multiplication API for:
 
-#### Calculating public keys from private keys
+## Calculating public keys from private keys
 
 **Note:** this functionality is already provided at a high level using the
 `Crypto::PrivateKey#public_key` and `Crypto::SigningKey#verify_key` methods.
@@ -41,7 +41,7 @@ Note that every public key in NaCl is a point on an elliptic curve, calculated
 by multiplying the base point by your private key (which is treated as an
 integer)
 
-#### Diffie-Hellman
+## Diffie-Hellman
 
 **Note:** this functionality is already provided at a high level using the
 `Crypto::Box` class.  That class also provides a mechanism for exchanging
