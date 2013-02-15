@@ -4,15 +4,15 @@
 Think of SecretBox like a safe: you can put information inside of
 it, and anyone with the combination can open it.
 
-* Crypto::SecretBox: Authenticated secret-key encryption
+* **Crypto::SecretBox**: Authenticated secret-key encryption
 
 ### Public-key Encryption
 
 Box works similarly to GPG: anyone can publish a public key, and if you have someone's public key, you can put messages into the box, but once closed, only the holder of the private key can open it. 
 
-* [[Crypto::Box]]: Authenticated public-key encryption
-* [[Crypto::PrivateKey]]: Private keys for [[Crypto::Box]]
-* [[Crypto::PublicKey]]: Public keys for [[Crypto::Box]]
+* **Crypto::Box**: Authenticated public-key encryption
+* **Crypto::PrivateKey**: Private keys for [[Crypto::Box]]
+* **Crypto::PublicKey**: Public keys for [[Crypto::Box]]
 
 ### [[Digital Signatures]]
 
@@ -21,11 +21,13 @@ everyone's signature is unique. Digital signatures work similarly in
 that they are unique to holders of a private key, but unlike real
 world signatures, digital signatures are unforgeable.
 
-* Crypto::SigningKey: Create digital signatures
-* Crypto::VerifyKey: Verify digital signatures
+* **Crypto::SigningKey**: Create digital signatures
+* **Crypto::VerifyKey**: Verify digital signatures
 
 ## Power User Features
 
-* [[Crypto::Point]]: Raw access to NaCl's Curve25519 public-key system
+### [[Elliptic Curve Cryptography]]
+
+* **Crypto::Point**: Raw access to NaCl's Curve25519 public-key system
 
 *NOTE: crypto is really, really, really, really, really hard
