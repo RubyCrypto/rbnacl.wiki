@@ -1,4 +1,4 @@
-### Encoding system: Crypto::Encoder
+`Crypto::Encoder` provides the RbNaCl encoding system.
 
 RbNaCl supports a simple pluggable system for serializing messages in different
 string encoding formats. Formats are identified as symbols and are typically
