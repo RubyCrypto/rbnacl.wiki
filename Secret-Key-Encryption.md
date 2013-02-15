@@ -5,6 +5,18 @@ it, and anyone with the combination can open it.  Also, like any
 high security safe, any attempts to tamper with the safe or its
 contents will be detected.
 
+## Important Usage Notes
+
+* **What the algorithm does for you**: ensures data is kept confidential and
+  that it cannot be undetectably modified by an attacker
+* **What the algorithm expects from you**: a secret key which must be kept
+  confidential, and a unique ("nonce") value each time the SecretBox function
+  is used. The SecretBox function must never ever be called with the same
+  key:nonce pair!
+* **What happens if you reuse a nonce**: ALL IS LOST! complete loss of the
+  confidentiality of your data (provided nonces are reused with the same key).
+  Do ***NOT*** let this happen or you are breaking the security of your system
+
 ## Code Example
 
 ``` ruby
@@ -33,18 +45,6 @@ crypto_secret_box.open(nonce, corrupted_ciphertext)
 #=> Crypto::CryptoError exception is raised.
 # Chosen ciphertext attacks are prevented by authentication and constant-time comparisons
 ```
-
-## Important Usage Notes
-
-* **What the algorithm does for you**: ensures data is kept confidential and
-  that it cannot be undetectably modified by an attacker
-* **What the algorithm expects from you**: a secret key which must be kept
-  confidential, and a unique ("nonce") value each time the SecretBox function
-  is used. The SecretBox function must never ever be called with the same
-  key:nonce pair!
-* **What happens if you reuse a nonce**: ALL IS LOST! complete loss of the
-  confidentiality of your data (provided nonces are reused with the same key).
-  Do ***NOT*** let this happen or you are breaking the security of your system
 
 ## Algorithm details
 * **Encryption**: [XSalsa20 stream cipher](http://en.wikipedia.org/wiki/Salsa20)
