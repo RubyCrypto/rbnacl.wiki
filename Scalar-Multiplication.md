@@ -20,8 +20,7 @@ point, the "standard group element". You can obtain this by calling:
 Crypto::Point.base
 ```
 
-There are a few interesting use cases you may consider using the scalar
-multiplication API for:
+There are a few interesting use cases for this API documented below.
 
 ## Calculating public keys from private keys
 
