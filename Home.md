@@ -61,4 +61,6 @@ Miscellaneous features which can be used in conjunction with the cryptographic f
 
 Learn how to test your RbNaCl projects under Travis CI
 
+---
+
 *NOTE: crypto is really, really, really, really, really hard
