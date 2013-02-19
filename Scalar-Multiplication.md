@@ -1,4 +1,4 @@
-![Here be DRAGONS](https://raw.github.com/cryptosphere/rbnacl/master/dragons.png)
+![Here be DRAGONS](https://raw.github.com/cryptosphere/rbnacl/master/images/dragons.png)
 
 **WARNING**: Power-user feature. Not for the faint-at-heart.
 
