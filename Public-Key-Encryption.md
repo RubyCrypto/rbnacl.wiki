@@ -1,7 +1,7 @@
 `Crypto::Box` provides **authenticated public-key encryption**
 
 Imagine Alice wants something valuable shipped to her. Because it's valuable, she wants to make sure it arrives securely (i.e. hasn't been opened or tampered with) and that it's not a forgery (i.e. it's actually
-from the sender she's expecting it to be from)
+from the sender she's expecting it to be from and nobody's pulling the old switcheroo)
 
 One way she can do this is by providing the sender (let's call him Bob) with a high-security box of her choosing. She provides Bob with this box, and something else: a padlock, but a padlock without a key. Alice is keeping that key all to herself. Bob can put items in the box then put the padlock onto it,
 but once the padlock snaps shut, the box cannot be opened by anyone who doesn't have Alice's private key.
