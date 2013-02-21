@@ -41,23 +41,12 @@ verify_key.verify!(message, signature, :hex)
 
 ## Algorithm features:
 
-* **Small keys**: Ed25519 keys are only 256-bits (32 bytes), making them
-  small enough to easily copy around. Ed25519 also allows the public key
-  to be derived from the private key, meaning that it doesn't need to be
-  included in a serialized private key in cases you want both.
-* **Small signatures**: Ed25519 signatures are only 512-bits (64 bytes),
-  one of the smallest signature sizes available.
-* **Deterministic**: Unlike (EC)DSA, Ed25519 does not rely on an entropy
-  source when signing messages, but instead computes signature nonces from
-  a combination of a hash of the signing key's "seed" and the message to
-  be signed. This avoids using an entropy source for nonces, which can be
-  a potential attack vector if the entropy source is not generating good
-  random numbers. Even a single reused nonce can lead to a complete disclosure
-  of the private key in these schemes, which Ed25519 avoids entirely by being
-  deterministic instead of tied to an entropy source.
-* **Collision Resistant**: Hash-function collisions do not break this
-  system. This adds a layer of defense against the possibility of weakness
-  in the selected hash function.
+* **Small keys**: Ed25519 keys are only 256-bits (32 bytes), making them small enough to easily copy and paste. Ed25519 also allows the public key to be derived from the private key, meaning that it doesn't need to be included in a serialized private key in cases you want both.
+* **Small signatures**: Ed25519 signatures are only 512-bits (64 bytes), one of the smallest signature sizes available.
+* **Deterministic**: Unlike (EC)DSA, Ed25519 does not rely on an entropy source when signing messages (which has lead to [catastrophic private key compromises][ps3]), but instead computes signature nonces from a combination of a hash of the signing key's "seed" and the message to be signed. This avoids using an entropy source for nonces, which can be a potential attack vector if the entropy source is not generating good  random numbers. Even a single reused nonce can lead to a complete disclosure of the private key in these schemes, which Ed25519 avoids entirely by being deterministic instead of tied to an entropy source.
+* **Collision Resistant**: Hash-function collisions do not break this system. This adds a layer of defense against the possibility of weakness in the selected hash function.
+
+[ps3]: http://www.mydigitallife.info/fail0verflow-hack-permanent-sony-ps3-crack-to-code-sign-homebrew-games-and-apps/
 
 ## Algorithm details:
 * **Public Keys**: [Curve25519 high-speed elliptic curve cryptography](http://cr.yp.to/ecdh.html)
