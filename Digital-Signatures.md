@@ -54,7 +54,7 @@ verify_key.verify!(message, signature, :hex)
 
 ## Algorithm diagram (Ed25519):
 
-![Ed25519 Diagram](https://raw.github.com/cryptosphere/rbnacl/master/ed25519.png)
+![Ed25519 Diagram](https://raw.github.com/cryptosphere/rbnacl/master/images/ed25519.png)
 
 * **k**: Ed25519 private key (passed into `Crypto::SigningKey#new`)
 * **A**: Ed25519 public key derived from *k*
