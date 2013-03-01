@@ -30,9 +30,14 @@ world signatures, digital signatures are unforgeable.
 
 HMAC provides hash-based [message authentication codes]((http://en.wikipedia.org/wiki/Message_authentication_code), the symmetric equivalent to digital signatures. Anyone who knows a particular secret value can use that value to generate MACs or verify the authenticity of a MAC for a given message.
 
+* **Crypto::HMAC::SHA256**: Create 256-bit MACs with SHA256
+* **Crypto::HMAC::SHA512256**: Create 256-bit MACs with SHA512
+
 ### [[Hash Functions]]
 
 Cryptographic hash functions compute a secure, fixed-length output from an arbitrarily long input. These functions are designed to keep the actual data being hashed confidential.
+
+* **Crypto::Hash**: Compute SHA256/SHA512 digests
 
 ## Power-User Cryptography
 
