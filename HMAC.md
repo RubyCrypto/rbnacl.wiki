@@ -1,4 +1,4 @@
-`Crypto::HMAC::SHA256` and `Crypto::HMAC::SHA512256` provide **secure message authenticators**.
+`Crypto::HMAC::SHA256` and `Crypto::HMAC::SHA512256` provide **secure hash-based message authenticators**.
 
 Message authenticators are the symmetric equivalent of [digital signatures|Digital Signatures]. They can be used to detect when a message has been (potentially maliciously) altered.
 
