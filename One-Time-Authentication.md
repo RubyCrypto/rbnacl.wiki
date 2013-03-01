@@ -1,6 +1,6 @@
 ![Here be DRAGONS](https://raw.github.com/cryptosphere/rbnacl/master/images/dragons.png)
 
-WARNING: power user feature. You probably want [[many-time authentication|Authenticators]] instead.
+WARNING: power user feature. You probably want [[HMAC]] instead.
 
 `Crypto::Auth::OneTime` provides **secure one-time authentication**
 
