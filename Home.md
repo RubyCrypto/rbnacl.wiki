@@ -26,9 +26,9 @@ world signatures, digital signatures are unforgeable.
 * **Crypto::SigningKey**: Create digital signatures
 * **Crypto::VerifyKey**: Verify digital signatures
 
-### [[Authenticators]]
+### [[HMAC]]
 
-Authenticators are the symmetric equivalent to digital signatures: anyone who knows a particular secret value can use that value to generate [message authentication codes](http://en.wikipedia.org/wiki/Message_authentication_code) (MACs) or verify the authenticity of a code for a given message.
+HMAC provides hash-based [message authentication codes]((http://en.wikipedia.org/wiki/Message_authentication_code), the symmetric equivalent to digital signatures. Anyone who knows a particular secret value can use that value to generate MACs or verify the authenticity of a MAC for a given message.
 
 ### [[Hash Functions]]
 
