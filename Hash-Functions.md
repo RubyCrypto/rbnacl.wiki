@@ -6,7 +6,7 @@ A cryptographic hash can be used for checking the integrity of data, but there
 is no secret involved in the hashing, so anyone can create the hash of a given
 message.
 
-![Hash function diagram](http://i.imgur.com/4zsybsJ.png)
+![Hash function diagram](https://github.com/cryptosphere/rbnacl/blob/master/images/hash.png?raw=true)
 
 ## Code Example
 
