@@ -68,4 +68,9 @@ crypto_box.open(nonce, corrupted_ciphertext)
 ## RDoc
 
 * [Crypto::Box][box]
+* [Crypto::PrivateKey][privatekey]
+* [Crypto::PublicKey][publickey]
+
 [box]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/Box
+[privatekey]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/PrivateKey
+[publickey]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/PublicKey
