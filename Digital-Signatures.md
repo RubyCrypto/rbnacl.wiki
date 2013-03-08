@@ -63,7 +63,7 @@ verify_key.verify!(message, signature, :hex)
 * **S**: Ed25519 signature
 
 ## See also
-* HMAC
+* [[HMAC]]
 
 ## RDoc
 * [Crypto::SigningKey][signingkey]
