@@ -62,8 +62,10 @@ verify_key.verify!(message, signature, :hex)
 * **R**: a deterministic nonce value calculated from a combination of private key data *RH* and the message *M*
 * **S**: Ed25519 signature
 
-## RDoc
+## See also
+* HMAC
 
+## RDoc
 * [Crypto::SigningKey][signingkey]
 * [Crypto::VerifyKey][verifykey]
 
