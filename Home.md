@@ -31,8 +31,8 @@ world signatures, digital signatures are unforgeable.
 
 HMAC provides hash-based [message authentication codes]((http://en.wikipedia.org/wiki/Message_authentication_code), the symmetric equivalent to digital signatures. Anyone who knows a particular secret value can use that value to generate MACs or verify the authenticity of a MAC for a given message.
 
-* [Crypto::HMAC::SHA256][sha256]: Create 256-bit MACs with SHA256
-* [Crypto::HMAC::SHA512256][sha512256]: Create 256-bit MACs with SHA512
+* [Crypto::HMAC::SHA256][hmacsha256]: Create 256-bit MACs with SHA256
+* [Crypto::HMAC::SHA512256][hmacsha512256]: Create 256-bit MACs with SHA512
 
 ### [[Hash Functions]]
 
@@ -77,7 +77,7 @@ Learn how to test your RbNaCl projects under Travis CI
 [publickey]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/PublicKey
 [signingkey]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/SigningKey
 [verifykey]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/VerifyKey
-[sha256]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/HMAC/SHA256
-[sha512256]:http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/HMAC/SHA512256
+[hmacsha256]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/HMAC/SHA256
+[hmacsha512256]:http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/HMAC/SHA512256
 [hash]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/Hash
 [point]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/Point
