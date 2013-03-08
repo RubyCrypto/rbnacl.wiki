@@ -7,15 +7,15 @@
 Think of SecretBox like a safe: you can put information inside of
 it, and anyone with the combination can open it.
 
-* **Crypto::SecretBox**: Authenticated secret-key encryption
+* [Crypto::SecretBox][secretbox]: Authenticated secret-key encryption
 
 ### [[Public-key Encryption]]
 
 Box works similarly to GPG: anyone can publish a public key, and if you have someone's public key, you can put messages into the box, but once closed, only the holder of the private key can open it. 
 
-* **Crypto::Box**: Authenticated public-key encryption
-* **Crypto::PrivateKey**: Private keys for Crypto::Box
-* **Crypto::PublicKey**: Public keys for Crypto::Box
+* [Crypto::Box][box]: Authenticated public-key encryption
+* [Crypto::PrivateKey][privatekey]: Private keys for Crypto::Box
+* [Crypto::PublicKey][publickey]: Public keys for Crypto::Box
 
 ### [[Digital Signatures]]
 
@@ -24,27 +24,27 @@ everyone's signature is unique. Digital signatures work similarly in
 that they are unique to holders of a private key, but unlike real
 world signatures, digital signatures are unforgeable.
 
-* **Crypto::SigningKey**: Create digital signatures
-* **Crypto::VerifyKey**: Verify digital signatures
+* [Crypto::SigningKey][signingkey]: Create digital signatures
+* [Crypto::VerifyKey][verifykey]: Verify digital signatures
 
 ### [[HMAC]]
 
 HMAC provides hash-based [message authentication codes]((http://en.wikipedia.org/wiki/Message_authentication_code), the symmetric equivalent to digital signatures. Anyone who knows a particular secret value can use that value to generate MACs or verify the authenticity of a MAC for a given message.
 
-* **Crypto::HMAC::SHA256**: Create 256-bit MACs with SHA256
-* **Crypto::HMAC::SHA512256**: Create 256-bit MACs with SHA512
+* [Crypto::HMAC::SHA256][sha256]: Create 256-bit MACs with SHA256
+* [Crypto::HMAC::SHA512256][sha512256]: Create 256-bit MACs with SHA512
 
 ### [[Hash Functions]]
 
 Cryptographic hash functions compute a secure, fixed-length output from an arbitrarily long input. These functions are designed to keep the actual data being hashed confidential.
 
-* **Crypto::Hash**: Compute SHA256/SHA512 digests
+* [Crypto::Hash][hash]: Compute SHA256/SHA512 digests
 
 ## Power-User Cryptography
 
 ### [[Scalar Multiplication]]
 
-* **Crypto::Point**: Raw access to NaCl's Curve25519 elliptic curve cryptography
+* [Crypto::Point][point]: Raw access to NaCl's Curve25519 elliptic curve cryptography
 
 ### [[One-time Authentication]]
 
@@ -70,3 +70,14 @@ Learn how to test your RbNaCl projects under Travis CI
 ---
 
 *NOTE: crypto is really, really, really, really, really hard
+
+[secretbox]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/SecretBox
+[box]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/Box
+[privatekey]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/PrivateKey
+[publickey]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/PublicKey
+[signingkey]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/SigningKey
+[verifykey]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/VerifyKey
+[sha256]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/HMAC/SHA256
+[sha512256]:http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/HMAC/SHA512256
+[hash]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/Hash
+[point]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/Point
