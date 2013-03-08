@@ -1,5 +1,4 @@
 [Crypto::SecretBox][secretbox] provides **authenticated secret-key encryption**.
-[secretbox]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/SecretBox
 
 Think of SecretBox like a safe: you can put information inside of
 it, and anyone with the combination can open it.  Also, like any
@@ -50,3 +49,8 @@ crypto_secret_box.open(nonce, corrupted_ciphertext)
 ## Algorithm details
 * **Encryption**: [XSalsa20 stream cipher](http://en.wikipedia.org/wiki/Salsa20)
 * **Authentication**: [Poly1305 MAC](http://en.wikipedia.org/wiki/Poly1305-AES)
+
+## RDoc
+
+* [Crypto::SecretBox][secretbox]
+[secretbox]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/SecretBox
