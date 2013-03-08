@@ -5,9 +5,10 @@ Message authenticators are the symmetric equivalent of [digital signatures|Digit
 Code Example
 ------------
 
-Sorry, there's not a code example for this yet. For now you can view the comments in the source code:
+Sorry, there's not a code example for this yet. For now you can view the RDoc:
 
-https://github.com/cryptosphere/rbnacl/blob/master/lib/rbnacl/hmac/sha256.rb
-https://github.com/cryptosphere/rbnacl/blob/master/lib/rbnacl/hmac/sha512256.rb
+* [Crypto::HMAC::SHA256][hmacsha256]: HMAC with SHA-256
+* [Crypto::HMAC::SHA512256][hmacsha512256]: HMAC with SHA-512, truncated to 256-bits
 
-TODO: Update this link to point to the RDoc when it's available (or write a damn Wiki page!)
+[hmacsha256]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/HMAC/SHA256
+[hmacsha512256]:http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/HMAC/SHA512256
