@@ -1,4 +1,5 @@
-`Crypto::Box` provides **authenticated public-key encryption**
+[Crypto::Box][box] provides **authenticated public-key encryption**
+[box]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/Box
 
 Imagine Alice wants something valuable shipped to her. Because it's valuable, she wants to make sure it arrives securely (i.e. hasn't been opened or tampered with) and that it's not a forgery (i.e. it's actually
 from the sender she's expecting it to be from and nobody's pulling the old switcheroo)
