@@ -2,13 +2,10 @@
 
 Message authenticators are the symmetric equivalent of [digital signatures|Digital Signatures]. They can be used to detect when a message has been (potentially maliciously) altered.
 
-Code Example
-------------
+## RDoc
 
-Sorry, there's not a code example for this yet. For now you can view the RDoc:
-
-* [Crypto::HMAC::SHA256][hmacsha256]: HMAC with SHA-256
-* [Crypto::HMAC::SHA512256][hmacsha512256]: HMAC with SHA-512, truncated to 256-bits
+* [Crypto::HMAC::SHA256][hmacsha256]
+* [Crypto::HMAC::SHA512256][hmacsha512256]
 
 [hmacsha256]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/HMAC/SHA256
 [hmacsha512256]:http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/HMAC/SHA512256
