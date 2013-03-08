@@ -61,3 +61,11 @@ verify_key.verify!(message, signature, :hex)
 * **M**: message to be signed
 * **R**: a deterministic nonce value calculated from a combination of private key data *RH* and the message *M*
 * **S**: Ed25519 signature
+
+## RDoc
+
+* [Crypto::SigningKey][signingkey]
+* [Crypto::VerifyKey][verifykey]
+
+[signingkey]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/SigningKey
+[verifykey]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/VerifyKey
