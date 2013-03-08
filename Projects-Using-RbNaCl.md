@@ -1,4 +1,4 @@
-Are you using Celluloid in an open source project? Add it to this list!
+Are you using RbNaCl in an open source project? Add it to this list!
 
 ### [Keyspace](https://github.com/livingsocial/keyspace)
 Simple secret storage for webapps
