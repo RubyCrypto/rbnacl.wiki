@@ -8,7 +8,7 @@
 
 RbNaCl is a complete NaCl binding designed to work everywhere via Ruby FFI. RbNaCl fully supports JRuby and all other Ruby VMs which implement FFI.
 
-## Q: Do I *have* to use mutual authentication with Crypto::Box? Is there any way to decrypt a message with only a private key without requiring the public key of the sender?
+## Q: Is there any way to decrypt a Crypto::Box message with only a private key without requiring the public key of the sender?
 
 **A:** Nope. And there probably never will be. This is an integral part of how the Curve25519 algorithm operates, and a design principle you should consider whenever using public key cryptography.
 
