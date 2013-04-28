@@ -22,7 +22,7 @@ contents will be detected.
 
 ``` ruby
 # generate a random secret key (or perhaps use scrypt or PBKDF2)
-key = Crypto::Random.random_bytes(Crypto::SecretBox::KEYBYTES)
+key = Crypto::Random.random_bytes(Crypto::SecretBox.key_bytes)
 
 # initialize the box
 crypto_secret_box = Crypto::SecretBox.new(key)
@@ -30,7 +30,8 @@ crypto_secret_box = Crypto::SecretBox.new(key)
 # encrypt a message using the box.
 # First, make a nonce.  One simple strategy is to use 24 random bytes.
 # The nonce isn't secret, and can be sent with the ciphertext.
-nonce = Crypto::Random.random_bytes(24)
+# The SecretBox instance has a nonce_bytes method for determining how many bytes should be in a nonce
+nonce = Crypto::Random.random_bytes(crypto_secret_box.nonce_bytes)
 message = "..."
 ciphertext = crypto_secret_box.box(nonce, message)
 #=> "..." # string of random looking bytes, 16 bytes longer than message.
