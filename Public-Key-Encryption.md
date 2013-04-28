@@ -44,7 +44,8 @@ crypto_box = Crypto::Box.new(public_key, someones_private_key)
 # encrypt a message using the box.
 # First, make a nonce.  One simple strategy is to use 24 random bytes.
 # The nonce isn't secret, and can be sent with the ciphertext.
-nonce = Crypto::Random.random_bytes(24)
+# crypto_box provides the #nonce_bytes method for its nonce length.
+nonce = Crypto::Random.random_bytes(crypto_box.nonce_bytes)
 message = "..."
 ciphertext = crypto_box.box(nonce, message)
 #=> "..." # string of random looking bytes, 16 bytes longer than message.
