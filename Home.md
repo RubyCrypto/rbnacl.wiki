@@ -38,7 +38,7 @@ HMAC provides hash-based [message authentication codes]((http://en.wikipedia.org
 
 Cryptographic hash functions compute a secure, fixed-length output from an arbitrarily long input. These functions are designed to keep the actual data being hashed confidential.
 
-* [Crypto::Hash][hash]: Compute SHA256/SHA512 digests
+* [Crypto::Hash][hash]: Compute SHA256/512 and Blake2b digests
 
 ## Power-User Cryptography
 
