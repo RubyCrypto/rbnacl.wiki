@@ -18,4 +18,8 @@ Crypto::Hash.sha256(message)
 # compute the SHA-512 digest of the message and hex-encode it.
 Crypto::Hash.sha512(message, :hex)
 #=> "ab67..." # a string of hexidecimal bytes.
+
+# compute the Blake2b digest of a message
+Crypto::Hash.blake2b(message)
+#=> "..." # a string of bytes.
 ```
