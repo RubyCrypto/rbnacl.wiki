@@ -6,7 +6,7 @@ RbNaCl is a complete NaCl binding designed to work everywhere via Ruby FFI. RbNa
 
 ## Q: Is there any way to decrypt a Crypto::Box message with only a private key without requiring the public key of the sender?
 
-**A:** Nope. And there probably never will be. This is an integral part of how the Curve25519 algorithm operates, and a design principle you should consider whenever using public key cryptography.
+**A:** No, and there never will be. This is an integral part of how the Curve25519 algorithm operates, and the [mutual authentication](http://en.wikipedia.org/wiki/Mutual_authentication) it provides is a design principle you should consider whenever using public key cryptography.
 
 ## Q: Is there any kind of streaming API for Crypto::Box/Crypto::SecretBox?
 
