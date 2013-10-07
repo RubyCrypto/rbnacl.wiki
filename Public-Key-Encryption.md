@@ -36,29 +36,29 @@ private_key = RbNaCl::PrivateKey.generate
 public_key  = private_key.public_key
 
 # initialize the box
-crypto_box = RbNaCl::Box.new(someones_public_key, private_key)
+box = RbNaCl::Box.new(someones_public_key, private_key)
 
 # the other person does this with your key
-crypto_box = RbNaCl::Box.new(public_key, someones_private_key)
+box = RbNaCl::Box.new(public_key, someones_private_key)
 # on sending or receiving the first message, the shared key is derived.
 
 # encrypt a message using the box.
 # First, make a nonce.  One simple strategy is to use 24 random bytes.
 # The nonce isn't secret, and can be sent with the ciphertext.
 # crypto_box provides the #nonce_bytes method for its nonce length.
-nonce = RbNaCl::Random.random_bytes(crypto_box.nonce_bytes)
+nonce = RbNaCl::Random.random_bytes(box.nonce_bytes)
 message = "..."
-ciphertext = crypto_box.encrypt(nonce, message)
+ciphertext = box.encrypt(nonce, message)
 #=> "..." # string of random looking bytes, 16 bytes longer than message.
 # The extra 16-bytes are the authenticator
 
 # decrypt a message
 # NB: Same nonce used here.
-decrypted_message = crypto_box.decrypt(nonce, ciphertext)
+decrypted_message = box.decrypt(nonce, ciphertext)
 #=> "..."
 
 # But if the ciphertext has been tampered with:
-crypto_box.open(nonce, corrupted_ciphertext)
+box.open(nonce, corrupted_ciphertext)
 #=> RbNaCl::CryptoError exception is raised.
 # Chosen ciphertext attacks are prevented by authentication and constant-time comparisons
 ```
@@ -70,10 +70,10 @@ crypto_box.open(nonce, corrupted_ciphertext)
 
 ## RDoc
 
-* [Crypto::Box][box]
-* [Crypto::PrivateKey][privatekey]
-* [Crypto::PublicKey][publickey]
+* [RbNaCl::Box][box]
+* [RbNaCl::PrivateKey][privatekey]
+* [RbNaCl::PublicKey][publickey]
 
-[box]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/Box
-[privatekey]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/PrivateKey
-[publickey]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/PublicKey
+[box]: http://rubydoc.info/github/cryptosphere/rbnacl/RbNaCl/Boxes/Curve25519XSalsa20Poly1305
+[privatekey]: http://rubydoc.info/github/cryptosphere/rbnacl/RbNaCl/Boxes/Curve25519XSalsa20Poly1305/PrivateKey
+[publickey]: http://rubydoc.info/github/cryptosphere/rbnacl/RbNaCl/Boxes/Curve25519XSalsa20Poly1305/PublicKey
