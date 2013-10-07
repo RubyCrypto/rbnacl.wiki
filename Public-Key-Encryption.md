@@ -1,4 +1,4 @@
-[Crypto::Box][box] provides **authenticated public-key encryption**
+[RbNaCl::Box][box] provides **authenticated public-key encryption**
 
 Imagine Alice wants something valuable shipped to her. Because it's valuable, she wants to make sure it arrives securely (i.e. hasn't been opened or tampered with) and that it's not a forgery (i.e. it's actually
 from the sender she's expecting it to be from and nobody's pulling the old switcheroo)
@@ -30,35 +30,36 @@ This bidirectional guarantee around identity is known as [mutual authentication]
 
 ``` ruby
 # generate a private key
-private_key = Crypto::PrivateKey.generate
+private_key = RbNaCl::PrivateKey.generate
 
 # send the public key to someone (or everyone)
 public_key  = private_key.public_key
 
 # initialize the box
-crypto_box = Crypto::Box.new(someones_public_key, private_key)
+crypto_box = RbNaCl::Box.new(someones_public_key, private_key)
+
 # the other person does this with your key
-crypto_box = Crypto::Box.new(public_key, someones_private_key)
+crypto_box = RbNaCl::Box.new(public_key, someones_private_key)
 # on sending or receiving the first message, the shared key is derived.
 
 # encrypt a message using the box.
 # First, make a nonce.  One simple strategy is to use 24 random bytes.
 # The nonce isn't secret, and can be sent with the ciphertext.
 # crypto_box provides the #nonce_bytes method for its nonce length.
-nonce = Crypto::Random.random_bytes(crypto_box.nonce_bytes)
+nonce = RbNaCl::Random.random_bytes(crypto_box.nonce_bytes)
 message = "..."
-ciphertext = crypto_box.box(nonce, message)
+ciphertext = crypto_box.encrypt(nonce, message)
 #=> "..." # string of random looking bytes, 16 bytes longer than message.
 # The extra 16-bytes are the authenticator
 
 # decrypt a message
 # NB: Same nonce used here.
-decrypted_message = crypto_box.open(nonce, ciphertext)
+decrypted_message = crypto_box.decrypt(nonce, ciphertext)
 #=> "..."
 
 # But if the ciphertext has been tampered with:
 crypto_box.open(nonce, corrupted_ciphertext)
-#=> Crypto::CryptoError exception is raised.
+#=> RbNaCl::CryptoError exception is raised.
 # Chosen ciphertext attacks are prevented by authentication and constant-time comparisons
 ```
 
