@@ -73,7 +73,7 @@ Learn how to test your RbNaCl projects under Travis CI
 
 ### Scalar Multiplication
 
-* [RbNaCl::GroupElement][point]: Raw access to NaCl's Curve25519 elliptic curve cryptography
+* [RbNaCl::GroupElement][groupelement]: Raw access to NaCl's Curve25519 elliptic curve cryptography
 
 ---
 
@@ -87,5 +87,5 @@ Learn how to test your RbNaCl projects under Travis CI
 [verifykey]: http://rubydoc.info/github/cryptosphere/rbnacl/RbNaCl/Signatures/Ed25519/VerifyKey
 [hmacsha256]: http://rubydoc.info/github/cryptosphere/rbnacl/RbNaCl/HMAC/SHA256
 [hmacsha512256]: http://rubydoc.info/github/cryptosphere/rbnacl/RbNaCl/HMAC/SHA512256
-[hash]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/Hash
-[point]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/Point
+[hash]: http://rubydoc.info/github/cryptosphere/rbnacl/RbNaCl/Hash
+[groupelement]: http://rubydoc.info/github/cryptosphere/rbnacl/RbNaCl/GroupElements/Curve25519
