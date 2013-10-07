@@ -4,19 +4,15 @@
 ## Easier-to-Use Cryptography*
 ### [[Secret-key Encryption]]
 
-Think of SecretBox like a safe: you can put information inside of
-it, and anyone with the combination can open it.
+Secret-key encryption works like a safe: you can put information inside of a "SecretBox", and anyone with the combination can open it.
 
 ### [[Public-key Encryption]]
 
-Box works similarly to GPG: anyone can publish a public key, and if you have someone's public key, you can put messages into the box, but once closed, only the holder of the private key can open it. 
+NaCl's public-key encryption works similarly to GPG: anyone can publish a public key, and if you have someone's public key, you can put messages into a "Box", but once closed, only the holder of the private key can open it. 
 
 ### [[Digital Signatures]]
 
-In the real world, signatures help uniquely identify people because
-everyone's signature is unique. Digital signatures work similarly in
-that they are unique to holders of a private key, but unlike real
-world signatures, digital signatures are unforgeable.
+In the real world, signatures help uniquely identify people because everyone's signature is unique. Digital signatures work similarly in that they are unique to holders of a private key, but unlike real world signatures, digital signatures are unforgeable.
 
 ### [[HMAC]]
 
