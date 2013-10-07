@@ -10,33 +10,31 @@ authentic.
 
 ## Code Example
 
-### Signer's perspective (Crypto::SigningKey):
+### Signer's perspective (RbNaCl::SigningKey):
 
 ```ruby
 # Generate a new random signing key
-signing_key = Crypto::SigningKey.generate
+signing_key = RbNaCl::SigningKey.generate
 
 # Sign a message with the signing key
-# Signature will be returned in hex format
-signature = signing_key.sign(message, :hex)
+signature = signing_key.sign(message)
 
 # Obtain the verify key for a given signing key
 verify_key = signing_key.verify_key
 
-# Serialize the verify key to send it to a third party
-# Verify key will be returned in hex format
-verify_key.to_s(:hex)
+# Convert the verify key to a string to send it to a third party
+verify_key.to_s
 ```
 
-### Verifier's perspective (Crypto::VerifyKey):
+### Verifier's perspective (RbNaCl::VerifyKey):
 
 ```ruby
-# Create a VerifyKey object from a hex serialized public key
-verify_key = Crypto::VerifyKey.new(verify_key_hex, :hex)
+# Create a VerifyKey object from a public key
+verify_key = RbNaCl::VerifyKey.new(verify_key)
 
 # Check the validity of a message's signature
-# Will raise Crypto::BadSignatureError if the signature check fails
-verify_key.verify!(message, signature, :hex)
+# Will raise RbNaCl::BadSignatureError if the signature check fails
+verify_key.verify!(message, signature)
 ```
 
 ## Algorithm features:
