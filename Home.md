@@ -7,12 +7,14 @@
 Think of SecretBox like a safe: you can put information inside of
 it, and anyone with the combination can open it.
 
-* **RDoc**: [RbNaCl::SecretBox][secretbox] (alias to [RbNaCl::SecretBoxes::XSalsa20Poly1305][secretbox]) 
+**RDoc**:
+* [RbNaCl::SecretBox][secretbox] (alias to [RbNaCl::SecretBoxes::XSalsa20Poly1305][secretbox]) 
 
 ### [[Public-key Encryption]]
 
 Box works similarly to GPG: anyone can publish a public key, and if you have someone's public key, you can put messages into the box, but once closed, only the holder of the private key can open it. 
 
+**RDoc**:
 * [RbNaCl::Box][box]: Authenticated public-key encryption
 * [RbNaCl::PrivateKey][privatekey]: Private keys for RbNaCl::Box
 * [RbNaCl::PublicKey][publickey]: Public keys for RbNaCl::Box
@@ -24,6 +26,7 @@ everyone's signature is unique. Digital signatures work similarly in
 that they are unique to holders of a private key, but unlike real
 world signatures, digital signatures are unforgeable.
 
+**RDoc**:
 * [RbNaCl::SigningKey][signingkey]: Create digital signatures
 * [RbNaCl::VerifyKey][verifykey]: Verify digital signatures
 
@@ -31,6 +34,7 @@ world signatures, digital signatures are unforgeable.
 
 HMAC provides hash-based [message authentication codes]((http://en.wikipedia.org/wiki/Message_authentication_code), the symmetric equivalent to digital signatures. Anyone who knows a particular secret value can use that value to generate MACs or verify the authenticity of a MAC for a given message.
 
+**RDoc**:
 * [RbNaCl::HMAC::SHA256][hmacsha256]: Create 256-bit MACs with SHA256
 * [RbNaCl::HMAC::SHA512256][hmacsha512256]: Create 256-bit MACs with SHA512
 
@@ -38,12 +42,14 @@ HMAC provides hash-based [message authentication codes]((http://en.wikipedia.org
 
 Cryptographic hash functions compute a secure, fixed-length output from an arbitrarily long input. These functions are designed to keep the actual data being hashed confidential.
 
+**RDoc**:
 * [RbNaCl::Hash][hash]: Compute SHA256/512 and Blake2b digests
 
 ## Power-User Cryptography
 
 ### [[Scalar Multiplication]]
 
+**RDoc**:
 * [RbNaCl::GroupElement][point]: Raw access to NaCl's Curve25519 elliptic curve cryptography
 
 ### [[One-time Authentication]]
