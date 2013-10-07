@@ -74,9 +74,9 @@ Learn how to test your RbNaCl projects under Travis CI
 *NOTE: crypto is really, really, really, really, really hard
 
 [secretbox]: http://rubydoc.info/github/cryptosphere/rbnacl/RbNaCl/SecretBoxes/XSalsa20Poly1305
-[box]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/Box
-[privatekey]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/PrivateKey
-[publickey]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/PublicKey
+[box]: http://rubydoc.info/github/cryptosphere/rbnacl/RbNaCl/Boxes/Curve25519XSalsa20Poly1305
+[privatekey]: http://rubydoc.info/github/cryptosphere/rbnacl/RbNaCl/Boxes/Curve25519XSalsa20Poly1305/PrivateKey
+[publickey]: http://rubydoc.info/github/cryptosphere/rbnacl/RbNaCl/Boxes/Curve25519XSalsa20Poly1305/PublicKey
 [signingkey]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/SigningKey
 [verifykey]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/VerifyKey
 [hmacsha256]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/HMAC/SHA256
