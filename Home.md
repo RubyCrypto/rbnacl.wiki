@@ -7,7 +7,7 @@
 Think of SecretBox like a safe: you can put information inside of
 it, and anyone with the combination can open it.
 
-* [Crypto::SecretBox][secretbox]: Authenticated secret-key encryption
+* [RbNaCl::SecretBox][secretbox]: (alias to [RbNaCl::SecretBoxes::XSalsa20Poly1305][secretbox]) Authenticated secret-key encryption
 
 ### [[Public-key Encryption]]
 
@@ -71,7 +71,7 @@ Learn how to test your RbNaCl projects under Travis CI
 
 *NOTE: crypto is really, really, really, really, really hard
 
-[secretbox]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/SecretBox
+[secretbox]: http://rubydoc.info/github/cryptosphere/rbnacl/RbNaCl/SecretBoxes/XSalsa20Poly1305
 [box]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/Box
 [privatekey]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/PrivateKey
 [publickey]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/PublicKey
