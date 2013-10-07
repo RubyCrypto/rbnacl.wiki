@@ -7,7 +7,7 @@
 Think of SecretBox like a safe: you can put information inside of
 it, and anyone with the combination can open it.
 
-* **RDoc**: Authenticated secret-key encryption: [RbNaCl::SecretBox][secretbox] (alias to [RbNaCl::SecretBoxes::XSalsa20Poly1305][secretbox]) 
+* **RDoc**: [RbNaCl::SecretBox][secretbox] (alias to [RbNaCl::SecretBoxes::XSalsa20Poly1305][secretbox]) 
 
 ### [[Public-key Encryption]]
 
