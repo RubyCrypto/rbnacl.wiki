@@ -61,8 +61,8 @@ verify_key.verify!(message, signature)
 * **S**: Ed25519 signature
 
 ## RDoc
-* [Crypto::SigningKey][signingkey]
-* [Crypto::VerifyKey][verifykey]
+* [RbNaCl::SigningKey][signingkey]
+* [RbNaCl::VerifyKey][verifykey]
 
-[signingkey]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/SigningKey
-[verifykey]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/VerifyKey
+[signingkey]: http://rubydoc.info/github/cryptosphere/rbnacl/RbNaCl/Signatures/Ed25519/SigningKey
+[verifykey]: http://rubydoc.info/github/cryptosphere/rbnacl/RbNaCl/Signatures/Ed25519/VerifyKey
