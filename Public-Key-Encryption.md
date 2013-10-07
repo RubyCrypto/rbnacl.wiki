@@ -39,7 +39,7 @@ public_key  = private_key.public_key
 box = RbNaCl::Box.new(someones_public_key, private_key)
 
 # the other person does this with your key
-box = RbNaCl::Box.new(public_key, someones_private_key)
+other_box = RbNaCl::Box.new(public_key, someones_private_key)
 # on sending or receiving the first message, the shared key is derived.
 
 # encrypt a message using the box.
@@ -54,11 +54,11 @@ ciphertext = box.encrypt(nonce, message)
 
 # decrypt a message
 # NB: Same nonce used here.
-decrypted_message = box.decrypt(nonce, ciphertext)
+decrypted_message = other_box.decrypt(nonce, ciphertext)
 #=> "..."
 
 # But if the ciphertext has been tampered with:
-box.open(nonce, corrupted_ciphertext)
+other_box.open(nonce, corrupted_ciphertext)
 #=> RbNaCl::CryptoError exception is raised.
 # Chosen ciphertext attacks are prevented by authentication and constant-time comparisons
 ```
