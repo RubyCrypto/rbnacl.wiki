@@ -54,7 +54,7 @@ Cryptographic hash functions compute a secure, fixed-length output from an arbit
 
 ### [[One-time Authentication]]
 
-* Raw access to the Poly1305 one-time MAC function used by [Crypto::Box][box] and [Crypto::SecretBox][secretbox] to authenticate messages
+* Raw access to the Poly1305 one-time MAC function used by [RbNaCl::Box][box] and [RbNaCl::SecretBox][secretbox] to authenticate messages
 
 ## Additional Features
 
