@@ -54,7 +54,7 @@ verify_key.verify!(message, signature)
 
 ![Ed25519 Diagram](https://raw.github.com/cryptosphere/rbnacl/master/images/ed25519.png)
 
-* **k**: Ed25519 private key (passed into `Crypto::SigningKey#new`)
+* **k**: Ed25519 private key (passed into `RbNaCl::SigningKey#new`)
 * **A**: Ed25519 public key derived from *k*
 * **M**: message to be signed
 * **R**: a deterministic nonce value calculated from a combination of private key data *RH* and the message *M*
