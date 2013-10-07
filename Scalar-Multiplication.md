@@ -2,7 +2,7 @@
 
 **WARNING**: Power-user feature. Not for the faint-at-heart.
 
-RbNaCl provides direct access to the high-speed elliptic curve cryptography available in NaCl (called [Curve25519][curve25519]) via the `Crypto::Point` API. Crypto::Point is an API for performing scalar multiplication, i.e. adding a point on a [Montgomery curve][montgomery] to itself a given number of times.
+RbNaCl provides direct access to the high-speed elliptic curve cryptography available in NaCl (called [Curve25519][curve25519]) via the `RbNaCl::GroupElement` API, which performs scalar multiplication, i.e. adding a point on a [Montgomery curve][montgomery] to itself a given number of times.
 This operation can be done relatively quickly, however the inverse operation, finding a [discrete logarithm][discretelogarithm], is much harder to compute. This asymmetry forms the basis of Curve25519's public key cryptography.
 
 [curve25519]: http://cr.yp.to/ecdh.html
