@@ -13,9 +13,9 @@ it, and anyone with the combination can open it.
 
 Box works similarly to GPG: anyone can publish a public key, and if you have someone's public key, you can put messages into the box, but once closed, only the holder of the private key can open it. 
 
-* [Crypto::Box][box]: Authenticated public-key encryption
-* [Crypto::PrivateKey][privatekey]: Private keys for Crypto::Box
-* [Crypto::PublicKey][publickey]: Public keys for Crypto::Box
+* [RbNaCl::Box][box]: Authenticated public-key encryption
+* [RbNaCl::PrivateKey][privatekey]: Private keys for RbNaCl::Box
+* [RbNaCl::PublicKey][publickey]: Public keys for RbNaCl::Box
 
 ### [[Digital Signatures]]
 
@@ -24,37 +24,33 @@ everyone's signature is unique. Digital signatures work similarly in
 that they are unique to holders of a private key, but unlike real
 world signatures, digital signatures are unforgeable.
 
-* [Crypto::SigningKey][signingkey]: Create digital signatures
-* [Crypto::VerifyKey][verifykey]: Verify digital signatures
+* [RbNaCl::SigningKey][signingkey]: Create digital signatures
+* [RbNaCl::VerifyKey][verifykey]: Verify digital signatures
 
 ### [[HMAC]]
 
 HMAC provides hash-based [message authentication codes]((http://en.wikipedia.org/wiki/Message_authentication_code), the symmetric equivalent to digital signatures. Anyone who knows a particular secret value can use that value to generate MACs or verify the authenticity of a MAC for a given message.
 
-* [Crypto::HMAC::SHA256][hmacsha256]: Create 256-bit MACs with SHA256
-* [Crypto::HMAC::SHA512256][hmacsha512256]: Create 256-bit MACs with SHA512
+* [RbNaCl::HMAC::SHA256][hmacsha256]: Create 256-bit MACs with SHA256
+* [RbNaCl::HMAC::SHA512256][hmacsha512256]: Create 256-bit MACs with SHA512
 
 ### [[Hash Functions]]
 
 Cryptographic hash functions compute a secure, fixed-length output from an arbitrarily long input. These functions are designed to keep the actual data being hashed confidential.
 
-* [Crypto::Hash][hash]: Compute SHA256/512 and Blake2b digests
+* [RbNaCl::Hash][hash]: Compute SHA256/512 and Blake2b digests
 
 ## Power-User Cryptography
 
 ### [[Scalar Multiplication]]
 
-* [Crypto::Point][point]: Raw access to NaCl's Curve25519 elliptic curve cryptography
+* [RbNaCl::GroupElement][point]: Raw access to NaCl's Curve25519 elliptic curve cryptography
 
 ### [[One-time Authentication]]
 
 * Raw access to the Poly1305 one-time MAC function used by [Crypto::Box][box] and [Crypto::SecretBox][secretbox] to authenticate messages
 
-## Support Features
-
-### [[Encoding System|Encoders]]
-
-RbNaCl supports serializing keys and other values in a variety of different formats, including hex, base32, and base64.
+## Additional Features
 
 ### [[Utilities]]
 
