@@ -83,9 +83,9 @@ Learn how to test your RbNaCl projects under Travis CI
 [box]: http://rubydoc.info/github/cryptosphere/rbnacl/RbNaCl/Boxes/Curve25519XSalsa20Poly1305
 [privatekey]: http://rubydoc.info/github/cryptosphere/rbnacl/RbNaCl/Boxes/Curve25519XSalsa20Poly1305/PrivateKey
 [publickey]: http://rubydoc.info/github/cryptosphere/rbnacl/RbNaCl/Boxes/Curve25519XSalsa20Poly1305/PublicKey
-[signingkey]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/SigningKey
-[verifykey]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/VerifyKey
-[hmacsha256]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/HMAC/SHA256
-[hmacsha512256]:http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/HMAC/SHA512256
+[signingkey]: http://rubydoc.info/github/cryptosphere/rbnacl/RbNaCl/Signatures/Ed25519/SigningKey
+[verifykey]: http://rubydoc.info/github/cryptosphere/rbnacl/RbNaCl/Signatures/Ed25519/VerifyKey
+[hmacsha256]: http://rubydoc.info/github/cryptosphere/rbnacl/RbNaCl/HMAC/SHA256
+[hmacsha512256]: http://rubydoc.info/github/cryptosphere/rbnacl/RbNaCl/HMAC/SHA512256
 [hash]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/Hash
 [point]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/Point
