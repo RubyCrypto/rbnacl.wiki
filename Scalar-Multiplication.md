@@ -21,7 +21,7 @@ There are a few interesting use cases for this API documented below.
 
 **Note:** this functionality is already provided at a high level using the `RbNaCl::PrivateKey#public_key` and `RbNaCl::SigningKey#verify_key` methods.
 
-Unlike systems like RSA where keys must always be stored in keypairs, NaCl allows you to store only the private key, and in cases where you would like the corresponding public key, you can use the scalar
+Unlike systems like RSA where keys must always be stored in keypairs, Curve25519 allows you to store only the private key, and in cases where you would like the corresponding public key, you can use the scalar
 multiplication API to calculate it for you:
 
 ```ruby
