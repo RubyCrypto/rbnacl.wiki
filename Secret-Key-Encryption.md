@@ -1,4 +1,4 @@
-[Crypto::SecretBox][secretbox] provides **authenticated secret-key encryption**.
+[RbNaCl::SecretBox][secretbox] provides **authenticated secret-key encryption**.
 
 Think of SecretBox like a safe: you can put information inside of
 it, and anyone with the combination can open it.  Also, like any
@@ -22,29 +22,29 @@ contents will be detected.
 
 ``` ruby
 # generate a random secret key (or perhaps use scrypt or PBKDF2)
-key = Crypto::Random.random_bytes(Crypto::SecretBox.key_bytes)
+key = RbNaCl::Random.random_bytes(RbNaCl::SecretBox.key_bytes)
 
 # initialize the box
-crypto_secret_box = Crypto::SecretBox.new(key)
+secret_box = RbNaCl::SecretBox.new(key)
 
 # encrypt a message using the box.
 # First, make a nonce.  One simple strategy is to use 24 random bytes.
 # The nonce isn't secret, and can be sent with the ciphertext.
 # The SecretBox instance has a nonce_bytes method for determining how many bytes should be in a nonce
-nonce = Crypto::Random.random_bytes(crypto_secret_box.nonce_bytes)
+nonce = RbNaCl::Random.random_bytes(secret_box.nonce_bytes)
 message = "..."
-ciphertext = crypto_secret_box.box(nonce, message)
+ciphertext = secret_box.encrypt(nonce, message)
 #=> "..." # string of random looking bytes, 16 bytes longer than message.
 # The extra 16-bytes are the authenticator
 
 # decrypt a message
 # NB: Same nonce used here.
-decrypted_message = crypto_secret_box.open(nonce, ciphertext)
+decrypted_message = secret_box.decrypt(nonce, ciphertext)
 #=> "..."
 
 # But if the ciphertext has been tampered with:
-crypto_secret_box.open(nonce, corrupted_ciphertext)
-#=> Crypto::CryptoError exception is raised.
+secret_box.open(nonce, corrupted_ciphertext)
+#=> RbNaCl::CryptoError exception is raised.
 # Chosen ciphertext attacks are prevented by authentication and constant-time comparisons
 ```
 
@@ -54,5 +54,5 @@ crypto_secret_box.open(nonce, corrupted_ciphertext)
 
 ## RDoc
 
-* [Crypto::SecretBox][secretbox]
-[secretbox]: http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/SecretBox
+* [RbNaCl::SecretBox][secretbox] (alias to [RbNaCl::SecretBoxes::XSalsa20Poly1305][secretbox])
+[secretbox]: http://rubydoc.info/github/cryptosphere/rbnacl/RbNaCl/SecretBoxes/XSalsa20Poly1305
