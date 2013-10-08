@@ -1,3 +1,5 @@
+**NOTE:** The Wiki covers the RbNaCl 2.0.0.pre API, which is presently only available on `master`
+
 * [[Frequently Asked Questions]] about RbNaCl
 * [[Projects Using RbNaCl]]
 
