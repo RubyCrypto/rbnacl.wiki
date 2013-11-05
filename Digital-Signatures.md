@@ -34,7 +34,7 @@ verify_key = RbNaCl::VerifyKey.new(verify_key)
 
 # Check the validity of a message's signature
 # Will raise RbNaCl::BadSignatureError if the signature check fails
-verify_key.verify!(message, signature)
+verify_key.verify(message, signature)
 ```
 
 ## Algorithm features:
