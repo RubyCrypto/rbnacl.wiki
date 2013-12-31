@@ -3,5 +3,8 @@ Are you using RbNaCl in an open source project? Add it to this list!
 ### [Keyspace](https://github.com/livingsocial/keyspace)
 Simple secret storage for webapps
 
+### [Confusion](https://github.com/cryptosphere/confusion)
+Easy-to-use encrypted messaging
+
 ### [Cryptosphere](https://github.com/cryptosphere/cryptosphere)
-Openly federated encrypted cloud storage
+Encrypted peer-to-peer web application platform for decentralized, privacy-preserving applications
