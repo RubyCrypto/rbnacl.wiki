@@ -57,6 +57,7 @@ send_public_key_to_bob(bob_private_key.public_key)
 
 # Once we've done that, Bob too can make a box for receiving messages
 box = RbNaCl::RandomNonceBox.from_keypair(bob_private_key, alice_public_key)
+```
 
 ## Encrypting with RandomNonceBox
 
