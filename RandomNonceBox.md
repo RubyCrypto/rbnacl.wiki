@@ -58,6 +58,26 @@ send_public_key_to_bob(bob_private_key.public_key)
 # Once we've done that, Bob too can make a box for receiving messages
 box = RbNaCl::RandomNonceBox.from_keypair(bob_private_key, alice_public_key)
 
+## Encrypting with RandomNonceBox
+
+The beauty of RandomNonceBox is once you've created one, encryption is simple:
+
+```ruby
+ciphertext = box.encrypt(plaintext)
+```
+
+That's it! You now have a ciphertext you can safely send to a 3rd party. While many Ruby libraries try to offer this sort of API, RbNaCl is one of the very few that actually gets it correct.
+
+## Decrypting with RandomNonceBox
+
+Once you've created a RandomNonceBox, the decryption API is similarly simple to encryption:
+
+```ruby
+plaintext = box.decrypt(ciphertext)
+```
+
+If ciphertext has been tampered with, this method will raise `RbNaCl::CryptoError`
+
 ## RDoc
 
 * [RbNaCl::RandomNoncebox](http://rubydoc.info/github/cryptosphere/rbnacl/master/RbNaCl/RandomNonceBox)
