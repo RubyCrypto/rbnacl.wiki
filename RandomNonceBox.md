@@ -41,6 +41,7 @@ bob_public_key = get_recipient_public_key
 
 # Alice can now make a RandomNoncebox for sending messages to Bob
 box = RbNaCl::RandomNonceBox.from_keypair(alice_private_key, bob_public_key)
+```
 
 #### Bob's Perspective (Receiving)
 
