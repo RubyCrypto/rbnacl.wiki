@@ -4,6 +4,13 @@
 * [[Projects Using RbNaCl]]
 
 ## Easier-to-Use Cryptography*
+
+### [[RandomNonceBox]]
+
+Confused about cryptography? Don't know which primitive to choose? Do you have no idea what a nonce is? No worries!
+
+RandomNonceBox puts cryptography on Rails. Think of it as omakase cryptography: all of the hard decisions have been made for you, providing the simplest API available while still providing the best cryptographic guarantees you are going to get out of a Ruby library, period.
+
 ### [[Secret-key Encryption]]
 
 Secret-key encryption works like a safe: you can put information inside of a "SecretBox", and anyone with the combination can open it.
