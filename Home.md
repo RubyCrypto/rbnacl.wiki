@@ -43,11 +43,14 @@ Direct access to the Poly1305 one-time MAC function used by [RbNaCl::Box][box] a
 
 ## Additional Features
 
+### [[Random Number Generation]]
+
+Create secure random numbers without screwing it up!
+
 ### [[Utilities]]
 
 Miscellaneous features which can be used in conjunction with the cryptographic features:
 
-* Random number generation
 * Constant-time string comparison
 
 ### [[Travis CI support]]
