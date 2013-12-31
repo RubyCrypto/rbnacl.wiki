@@ -24,7 +24,7 @@ This bidirectional guarantee around identity is known as [mutual authentication]
 * **What happens if you reuse a nonce**: ALL IS LOST! complete loss of the
   confidentiality of your data (provided nonces are reused with the same key).
   Do ***NOT*** let this happen or you are breaking the security of your system.
-* **What nonces should I use then?**: Use [RandomNonceBox](http://rubydoc.info/github/cryptosphere/rbnacl/master/Crypto/RandomNonceBox) if you're at all confused about what nonces to use.
+* **What nonces should I use then?**: Use [[RandomNonceBox]] if you're at all confused about what nonces to use.
 
 ## Code Example
 
