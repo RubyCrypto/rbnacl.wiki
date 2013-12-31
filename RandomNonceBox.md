@@ -6,8 +6,8 @@ The `RbNaCl::RandomNonceBox` class provides a simple, easy-to-use cryptographic 
 
 `RbNaCl::RandomNonceBox` provides two different APIs for creating boxes, one for secret-key encryption (a.k.a. symmetric encryption), and another for public-key encryption (a.k.a. asymmetric encryption). Here's a brief synopsis of the difference:
 
-**Secret-key encryption***: We want to encrypt a message with a key, and decrypt the message later with the same key
-**Public-key encryption***: We have two people or software systems that want to send encrypted messages to each other. Each of them has both a public and private key. The sender first obtains the recipient's public key, then encrypts the message from her secret key to his private key. The recipient obtains her private key and the message, and is able to decrypt it with his secret key. Once the message is decrypted, the sender knows the message is authentic and was sent from someone who had the sender's private key.
+* ***Secret-key encryption***: We want to encrypt a message with a key, and decrypt the message later with the same key
+* ***Public-key encryption***: We have two people or software systems that want to send encrypted messages to each other. Each of them has both a public and private key. The sender first obtains the recipient's public key, then encrypts the message from her secret key to his private key. The recipient obtains her private key and the message, and is able to decrypt it with his secret key. Once the message is decrypted, the sender knows the message is authentic and was sent from someone who had the sender's private key.
 
 Once we've created a `RbNaCl::RandomNonceBox` class, the API is the same for both secret-key and public-key encryption. The main difference is the constructor:
 
