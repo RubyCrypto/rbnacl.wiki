@@ -23,7 +23,7 @@ In the real world, signatures help uniquely identify people because everyone's s
 
 ### [[HMAC]]
 
-HMAC provides hash-based [message authentication codes]((http://en.wikipedia.org/wiki/Message_authentication_code), the symmetric equivalent to digital signatures. Anyone who knows a particular secret value can use that value to generate MACs or verify the authenticity of a MAC for a given message.
+HMAC provides hash-based [message authentication codes](http://en.wikipedia.org/wiki/Message_authentication_code), the symmetric equivalent to digital signatures. Anyone who knows a particular secret value can use that value to generate MACs or verify the authenticity of a MAC for a given message.
 
 ### [[Hash Functions]]
 
