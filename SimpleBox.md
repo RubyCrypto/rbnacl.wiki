@@ -44,7 +44,7 @@ send_public_key_to_bob(alice_private_key.public_key)
 bob_public_key = get_recipient_public_key
 
 # Alice can now make a Simplebox for sending messages to Bob
-box = RbNaCl::SimpleBox.from_keypair(alice_private_key, bob_public_key)
+box = RbNaCl::SimpleBox.from_keypair(bob_public_key, alice_private_key)
 ```
 
 #### Bob's Perspective (Receiving)
