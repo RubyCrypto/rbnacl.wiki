@@ -1,22 +1,24 @@
-The `RbNaCl::RandomNonceBox` class provides a simple, easy-to-use cryptographic API where all of the hard decisions have been made for you in advance. If you're looking to encrypt something, and you don't know much about cryptography, this is probably what you want to be using.
+*NOTE: RbNaCl::SimpleBox was previously known as RbNaCl::SimpleBox*
 
-`RbNaCl::RandomNonceBox` takes care of "nonce" handling for you, i.e. generating some random data associated with each message to make it unique, even if you encrypt the same message twice. You may not be aware that this is important, but it is, and this class handles it automatically by using a secure random data source.
+The `RbNaCl::SimpleBox` class provides a simple, easy-to-use cryptographic API where all of the hard decisions have been made for you in advance. If you're looking to encrypt something, and you don't know much about cryptography, this is probably what you want to be using.
 
-## Creating a RandomNonceBox
+`RbNaCl::SimpleBox` takes care of "nonce" handling for you, i.e. generating some random data associated with each message to make it unique, even if you encrypt the same message twice. You may not be aware that this is important, but it is, and this class handles it automatically by using a secure random data source.
 
-`RbNaCl::RandomNonceBox` provides two different APIs for creating boxes, one for secret-key encryption (a.k.a. symmetric encryption), and another for public-key encryption (a.k.a. asymmetric encryption). Here's a brief synopsis of the difference:
+## Creating a SimpleBox
+
+`RbNaCl::SimpleBox` provides two different APIs for creating boxes, one for secret-key encryption (a.k.a. symmetric encryption), and another for public-key encryption (a.k.a. asymmetric encryption). Here's a brief synopsis of the difference:
 
 * **Secret-key encryption**: We want to encrypt a message with a key, and decrypt the message later with the same key
 * **Public-key encryption**: We have two people or software systems that want to send encrypted messages to each other. Each of them has both a public and private key. The sender first obtains the recipient's public key, then encrypts the message from her secret key to his private key. The recipient obtains her private key and the message, and is able to decrypt it with his secret key. Once the message is decrypted, the sender knows the message is authentic and was sent from someone who had the sender's private key.
 
-Once we've created a `RbNaCl::RandomNonceBox` class, the API is the same for both secret-key and public-key encryption. The main difference is the constructor:
+Once we've created a `RbNaCl::SimpleBox`, the API is the same for both secret-key and public-key encryption. The main difference is the constructor:
 
-### Secret-key Encryption with RandomNonceBox
+### Secret-key Encryption with SimpleBox
 
-To create a RandomNonceBox for secret-key encryption, we can use the following code:
+To create a SimpleBox for secret-key encryption, we can use the following code:
 
 ```ruby
-box = RbNaCl::RandomNonceBox.from_secret_key(key)
+box = RbNaCl::SimpleBox.from_secret_key(key)
 ```
 
 We'll need to generate a key first, though! To do that, we can use RbNaCl's built-in random number generator:
@@ -25,9 +27,9 @@ We'll need to generate a key first, though! To do that, we can use RbNaCl's buil
 key = RbNaCl::Random.random_bytes(RbNaCl::SecretBox.key_bytes)
 ```
 
-### Public-key Encryption with RandomNonceBox
+### Public-key Encryption with SimpleBox
 
-To create a RandomNonceBox for public-key encryption, we can use the following code, which assumes we're the sender and her name is Alice, and the recipient is Bob:
+To create a SimpleBox for public-key encryption, we can use the following code, which assumes we're the sender and her name is Alice, and the recipient is Bob:
 
 #### Alice's Perspective (Sending)
 
@@ -41,8 +43,8 @@ send_public_key_to_bob(alice_private_key.public_key)
 # We'll also need to get Bob's public key over a secure channel somehow. Pseudocode:
 bob_public_key = get_recipient_public_key
 
-# Alice can now make a RandomNoncebox for sending messages to Bob
-box = RbNaCl::RandomNonceBox.from_keypair(alice_private_key, bob_public_key)
+# Alice can now make a Simplebox for sending messages to Bob
+box = RbNaCl::SimpleBox.from_keypair(alice_private_key, bob_public_key)
 ```
 
 #### Bob's Perspective (Receiving)
@@ -58,12 +60,12 @@ alice_public_key = get_sender_public_key
 send_public_key_to_bob(bob_private_key.public_key)
 
 # Once we've done that, Bob too can make a box for receiving messages
-box = RbNaCl::RandomNonceBox.from_keypair(bob_private_key, alice_public_key)
+box = RbNaCl::SimpleBox.from_keypair(bob_private_key, alice_public_key)
 ```
 
-## Encrypting with RandomNonceBox
+## Encrypting with SimpleBox
 
-The beauty of RandomNonceBox is once you've created one, encryption is simple:
+The beauty of SimpleBox is once you've created one, encryption is simple:
 
 ```ruby
 ciphertext = box.encrypt(plaintext)
@@ -71,9 +73,9 @@ ciphertext = box.encrypt(plaintext)
 
 That's it! You now have a ciphertext you can safely send to a 3rd party. While many Ruby libraries try to offer this sort of API, RbNaCl is one of the very few that actually gets it correct.
 
-## Decrypting with RandomNonceBox
+## Decrypting with SimpleBox
 
-Once you've created a RandomNonceBox, the decryption API is similarly simple to encryption:
+Once you've created a SimpleBox, the decryption API is similarly simple to encryption:
 
 ```ruby
 plaintext = box.decrypt(ciphertext)
@@ -83,4 +85,4 @@ If ciphertext has been tampered with, this method will raise `RbNaCl::CryptoErro
 
 ## RDoc
 
-* [RbNaCl::RandomNoncebox](http://rubydoc.info/github/cryptosphere/rbnacl/master/RbNaCl/RandomNonceBox)
+* [RbNaCl::SimpleBox](http://rubydoc.info/github/cryptosphere/rbnacl/master/RbNaCl/SimpleBox)
