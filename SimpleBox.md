@@ -60,7 +60,7 @@ alice_public_key = get_sender_public_key
 send_public_key_to_bob(bob_private_key.public_key)
 
 # Once we've done that, Bob too can make a box for receiving messages
-box = RbNaCl::SimpleBox.from_keypair(bob_private_key, alice_public_key)
+box = RbNaCl::SimpleBox.from_keypair(alice_public_key, bob_private_key)
 ```
 
 ## Encrypting with SimpleBox
