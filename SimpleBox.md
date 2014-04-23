@@ -1,4 +1,4 @@
-*NOTE: RbNaCl::SimpleBox was previously known as RbNaCl::SimpleBox*
+*NOTE: RbNaCl::SimpleBox was previously known as RbNaCl::RandomNonceBox*
 
 The `RbNaCl::SimpleBox` class provides a simple, easy-to-use cryptographic API where all of the hard decisions have been made for you in advance. If you're looking to encrypt something, and you don't know much about cryptography, this is probably what you want to be using.
 
