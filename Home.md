@@ -3,11 +3,11 @@
 
 ## Easier-to-Use Cryptography*
 
-### [[RandomNonceBox]]
+### [[SimpleBox]]
 
 Confused about cryptography? Don't know which primitive to choose? Do you have no idea what a nonce is? No worries!
 
-RandomNonceBox puts cryptography on Rails. Think of it as omakase cryptography: all of the hard decisions have been made for you, providing the simplest API available while still providing the best cryptographic guarantees you are going to get out of a Ruby library, period.
+SimpleBox puts cryptography on Rails. Think of it as omakase cryptography: all of the hard decisions have been made for you, providing the simplest API available while still providing the best cryptographic guarantees you are going to get out of a Ruby library, period.
 
 ### [[Secret-key Encryption]]
 
