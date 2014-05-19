@@ -29,6 +29,10 @@ HMAC provides hash-based [message authentication codes](http://en.wikipedia.org/
 
 Cryptographic hash functions compute a secure, fixed-length output from an arbitrarily long input. These functions are designed to keep the actual data being hashed confidential.
 
+### [[Password Hashing]]
+
+Hash functions specifically designed for the purposes of deriving cryptographic keys or password storage that is resistant to brute force.
+
 ## Power-User Cryptography
 
 ### [[Scalar Multiplication]]
@@ -81,6 +85,10 @@ Learn how to test your RbNaCl projects under Travis CI
 
 * [RbNaCl::Hash][hash]: Compute SHA256/512 and Blake2b digests
 
+### Password Hashing Functions
+
+* [RbNaCl::PasswordHash][pwhash]: Compute hashes for passwords that are designed to be resistant to brute force attacs
+
 ### Scalar Multiplication
 
 * [RbNaCl::GroupElement][groupelement]: Raw access to NaCl's Curve25519 elliptic curve cryptography
@@ -98,4 +106,5 @@ Learn how to test your RbNaCl projects under Travis CI
 [hmacsha256]: http://rubydoc.info/github/cryptosphere/rbnacl/RbNaCl/HMAC/SHA256
 [hmacsha512256]: http://rubydoc.info/github/cryptosphere/rbnacl/RbNaCl/HMAC/SHA512256
 [hash]: http://rubydoc.info/github/cryptosphere/rbnacl/RbNaCl/Hash
+[pwhash]: http://rubydoc.info/github/cryptosphere/rbnacl/RbNaCl/PasswordHash
 [groupelement]: http://rubydoc.info/github/cryptosphere/rbnacl/RbNaCl/GroupElements/Curve25519
