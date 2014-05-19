@@ -87,7 +87,7 @@ Learn how to test your RbNaCl projects under Travis CI
 
 ### Password Hashing Functions
 
-* [RbNaCl::PasswordHash][pwhash]: Compute hashes for passwords that are designed to be resistant to brute force attacs
+* [RbNaCl::PasswordHash][pwhash]: Compute hashes for passwords that are designed to be resistant to brute force attacks
 
 ### Scalar Multiplication
 
