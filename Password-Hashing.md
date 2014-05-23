@@ -20,5 +20,10 @@ memlimit = 2**24
 # Size of digest to compute in bytes (default 64)
 digest_size = 64
 
-digest = RbNaCl::PasswordHash.scrypt(password, salt, opslimit, memlimit, digest_size)
+digest = RbNaCl::PasswordHash.scrypt(
+  password, 
+  salt,
+  opslimit,
+  memlimit,
+  digest_size)
 ```
