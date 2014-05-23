@@ -4,7 +4,7 @@ Password hashing functions are specifically designed for password storage and/or
 
 RbNaCl (with libsodium >= 0.5.0) supports an algorithm known as [scrypt](https://www.tarsnap.com/scrypt.html) which is useful for both deriving encryption keys from a user's password and also or for storing digests of passwords in such a way that they cannot easily be reversed back into a user's original password. In addition, scrypt has a property called "sequential memory hardness", which adds a memory cost to the algorithm to make it even harder to brute force.
 
-# Code Example
+## Code Example
 
 ```ruby
 # Get the password somehow
