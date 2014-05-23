@@ -6,7 +6,7 @@ RbNaCl (with libsodium >= 0.5.0) supports an algorithm known as [scrypt](https:/
 
 # Code Example
 
-```
+```ruby
 # Get the password somehow
 password = ...
 
