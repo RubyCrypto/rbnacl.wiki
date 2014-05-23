@@ -25,5 +25,6 @@ digest = RbNaCl::PasswordHash.scrypt(
   salt,
   opslimit,
   memlimit,
-  digest_size)
+  digest_size
+)
 ```
