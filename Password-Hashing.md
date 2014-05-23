@@ -28,3 +28,7 @@ digest = RbNaCl::PasswordHash.scrypt(
   digest_size
 )
 ```
+
+## RDoc
+
+* [RbNaCl::PasswordHash](http://rubydoc.info/github/cryptosphere/rbnacl/RbNaCl/PasswordHash)
