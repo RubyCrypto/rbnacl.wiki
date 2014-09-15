@@ -57,7 +57,7 @@ bob_private_key = RbNaCl::PrivateKey.generate
 alice_public_key = get_sender_public_key
 
 # Next we need to send Alice our public key over a secure channel
-send_public_key_to_bob(bob_private_key.public_key)
+send_public_key_to_alice(bob_private_key.public_key)
 
 # Once we've done that, Bob too can make a box for receiving messages
 box = RbNaCl::SimpleBox.from_keypair(alice_public_key, bob_private_key)
