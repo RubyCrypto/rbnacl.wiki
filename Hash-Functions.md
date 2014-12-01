@@ -15,10 +15,6 @@ message.
 RbNaCl::Hash.sha256(message)
 #=> "..." # a string of bytes.
 
-# compute the SHA-512 digest of the message and hex-encode it.
-RbNaCl::Hash.sha512(message, :hex)
-#=> "ab67..." # a string of hexidecimal bytes.
-
 # compute the Blake2b digest of a message
 RbNaCl::Hash.blake2b(message)
 #=> "..." # a string of bytes.
