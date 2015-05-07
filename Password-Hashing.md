@@ -11,7 +11,7 @@ RbNaCl (with libsodium >= 0.5.0) supports an algorithm known as [scrypt](https:/
 password = ...
 
 # Generate a random salt (libsodium enforces 32-byte salts)
-salt = RbNaCl::Random.random_bytes(RbNaCl::PasswordHash::SCrypt::SALT_BYTES)
+salt = RbNaCl::Random.random_bytes(RbNaCl::PasswordHash::SCrypt::SALTBYTES)
 
 # scrypt CPU and memory cost parameters
 opslimit = 2**20
