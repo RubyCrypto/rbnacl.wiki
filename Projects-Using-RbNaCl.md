@@ -8,3 +8,6 @@ Easy-to-use encrypted messaging
 
 ### [Cryptosphere](https://github.com/cryptosphere/cryptosphere)
 Encrypted peer-to-peer web application platform for decentralized, privacy-preserving applications
+
+### [ruby-macaroons](https://github.com/localmed/ruby-macaroons)
+Macaroons Are Better Than Cookies! A Ruby implementation of the [Macaroons](http://macaroons.io) bearer credential format.
