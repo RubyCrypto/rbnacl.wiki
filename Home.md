@@ -1,5 +1,6 @@
 * [[Frequently Asked Questions]] about RbNaCl
 * [[Projects Using RbNaCl]]
+* [[Windows Installation]]
 
 ## Easier-to-Use Cryptography*
 
