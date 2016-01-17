@@ -56,10 +56,6 @@ Miscellaneous features which can be used in conjunction with the cryptographic f
 
 * Constant-time string comparison
 
-### [[Travis CI support]]
-
-Learn how to test your RbNaCl projects under Travis CI
-
 ## RDoc
 
 ### Secret-Key Encryption
