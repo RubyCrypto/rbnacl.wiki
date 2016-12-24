@@ -1,4 +1,4 @@
-# SecretBox
+# SecretBox: XSalsa20Poly1305
 
 [RbNaCl::SecretBox][secretbox] provides **authenticated secret-key encryption**.
 
