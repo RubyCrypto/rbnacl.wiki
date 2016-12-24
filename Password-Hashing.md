@@ -2,7 +2,7 @@ Password hashing functions are specifically designed for password storage and/or
 
 ## scrypt
 
-RbNaCl (with libsodium >= 0.5.0) supports an algorithm known as [scrypt](https://www.tarsnap.com/scrypt.html) which is useful for both deriving encryption keys from a user's password and also or for storing digests of passwords in such a way that they cannot easily be reversed back into a user's original password. In addition, scrypt has a property called "sequential memory hardness", which adds a memory cost to the algorithm to make it even harder to brute force.
+The [scrypt](https://www.tarsnap.com/scrypt.html) password hashing function is useful both for deriving encryption keys from a user's password (as a Key Derivation Function, or KDF) and also or for storing digests of passwords in such a way that they cannot easily be reversed back into a user's original password. In addition, scrypt has a property called "sequential memory hardness", which adds a memory cost to the algorithm to make it even harder to brute force.
 
 ### Code Example
 
@@ -27,6 +27,16 @@ digest = RbNaCl::PasswordHash.scrypt(
   memlimit,
   digest_size
 )
+```
+
+## Argon2
+
+The [Argon2](https://en.wikipedia.org/wiki/Argon2) password hashing algorithm is the winner of the 2013-2015 [Password Hashing Competition](https://password-hashing.net/) and is supported by libsodium versions 1.0.9+.
+
+### Code Example
+
+```ruby
+# Coming soon!
 ```
 
 ## RDoc
