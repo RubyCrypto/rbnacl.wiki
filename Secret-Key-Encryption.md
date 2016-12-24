@@ -102,4 +102,8 @@ cipher.decrypt(nonce, ad, corrupted_ciphertext)
 
 ## RDoc
 
-* [RbNaCl::AEAD::ChaCha20Poly1305IETF](http://www.rubydoc.info/gems/rbnacl/RbNaCl/AEAD/ChaCha20Poly1305IETF)
+* [RbNaCl::AEAD::ChaCha20Poly1305IETF]: Preferred modern IETF-approved version of ChaCha20Poly1305
+* [RbNaCl::AEAD::ChaCha20Poly1305Legacy]: Legacy version of ChaCha20Poly1305 for interop with older systems
+
+[RbNaCl::AEAD::ChaCha20Poly1305IETF]: http://www.rubydoc.info/gems/rbnacl/RbNaCl/AEAD/ChaCha20Poly1305IETF
+[RbNaCl::AEAD::ChaCha20Poly1305Legacy]: http://www.rubydoc.info/gems/rbnacl/RbNaCl/AEAD/ChaCha20Poly1305Legacy
