@@ -1,3 +1,5 @@
+# SecretBox
+
 [RbNaCl::SecretBox][secretbox] provides **authenticated secret-key encryption**.
 
 Think of SecretBox like a safe: you can put information inside of
@@ -56,3 +58,23 @@ secret_box.open(nonce, corrupted_ciphertext)
 
 * [RbNaCl::SecretBox][secretbox] (alias to [RbNaCl::SecretBoxes::XSalsa20Poly1305][secretbox])
 [secretbox]: http://rubydoc.info/github/cryptosphere/rbnacl/RbNaCl/SecretBoxes/XSalsa20Poly1305
+
+# ChaCha20Poly1305: Authenticated Encryption with Additional Data (AEAD)
+
+AEAD encryption modes provide a standard API for tamper-evident "authenticated" encryption which detects modifications to ciphertexts and also includes the ability to authenticate "additional" data sent in the clear along with an encrypted payload.
+
+RbNaCl presently exposes a single AEAD cipher: [ChaCha20Poly1305](https://tools.ietf.org/html/rfc7539), the successor to the Salsa20Poly1305 authenticated cipher. ChaCha20 is designed to perform well in software on a wide range of CPU architectures, often performing nearly as well as hardware implementations of AES on the same CPUs.
+
+## Code Example
+
+``` ruby
+# Coming soon!
+```
+
+## Algorithm details
+* **Encryption**: [ChaCha20 stream cipher](https://en.wikipedia.org/wiki/Salsa20#ChaCha_variant)
+* **Authentication**: [Poly1305 MAC](http://en.wikipedia.org/wiki/Poly1305-AES)
+
+## RDoc
+
+* [RbNaCl::AEAD::ChaCha20Poly1305IETF](http://www.rubydoc.info/gems/rbnacl/RbNaCl/AEAD/ChaCha20Poly1305IETF)
