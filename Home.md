@@ -61,6 +61,8 @@ Miscellaneous features which can be used in conjunction with the cryptographic f
 ### Secret-Key Encryption
 
 * [RbNaCl::SecretBox][secretbox] (alias to [RbNaCl::SecretBoxes::XSalsa20Poly1305][secretbox]) 
+* [RbNaCl::AEAD::ChaCha20Poly1305IETF]: ChaCha20Poly1305 AEAD stream cipher (preferred IETF variant)
+* [RbNaCl::AEAD::ChaCha20Poly1305Legacy]: ChaCha20Poly1305 AEAD stream cipher (obsolete pre-IETF variant)
 
 ### Public-Key Encryption
 
@@ -95,6 +97,8 @@ Miscellaneous features which can be used in conjunction with the cryptographic f
 *NOTE: crypto is really, really, really, really, really hard
 
 [secretbox]: http://rubydoc.info/github/cryptosphere/rbnacl/RbNaCl/SecretBoxes/XSalsa20Poly1305
+[RbNaCl::AEAD::ChaCha20Poly1305IETF]: http://www.rubydoc.info/gems/rbnacl/RbNaCl/AEAD/ChaCha20Poly1305IETF
+[RbNaCl::AEAD::ChaCha20Poly1305Legacy]: http://www.rubydoc.info/gems/rbnacl/RbNaCl/AEAD/ChaCha20Poly1305Legacy
 [box]: http://rubydoc.info/github/cryptosphere/rbnacl/RbNaCl/Boxes/Curve25519XSalsa20Poly1305
 [privatekey]: http://rubydoc.info/github/cryptosphere/rbnacl/RbNaCl/Boxes/Curve25519XSalsa20Poly1305/PrivateKey
 [publickey]: http://rubydoc.info/github/cryptosphere/rbnacl/RbNaCl/Boxes/Curve25519XSalsa20Poly1305/PublicKey
