@@ -23,24 +23,24 @@ contents will be detected.
 ## Code Example
 
 ``` ruby
-# generate a random secret key (or perhaps use scrypt or PBKDF2)
+# Generate a random secret key (or perhaps use scrypt or Argon2)
 key = RbNaCl::Random.random_bytes(RbNaCl::SecretBox.key_bytes)
 
-# initialize the box
+# Initialize the box
 secret_box = RbNaCl::SecretBox.new(key)
 
-# encrypt a message using the box.
-# First, make a nonce.  One simple strategy is to use 24 random bytes.
+# First, make a nonce: A single-use value never repeated under the same key
 # The nonce isn't secret, and can be sent with the ciphertext.
-# The SecretBox instance has a nonce_bytes method for determining how many bytes should be in a nonce
+# The cipher instance has a nonce_bytes method for determining how many bytes should be in a nonce
 nonce = RbNaCl::Random.random_bytes(secret_box.nonce_bytes)
+
+# Encrypt a message with SecretBox
 message = "..."
 ciphertext = secret_box.encrypt(nonce, message)
 #=> "..." # string of random looking bytes, 16 bytes longer than message.
 # The extra 16-bytes are the authenticator
 
-# decrypt a message
-# NB: Same nonce used here.
+# Decrypt a message, passing in the same nonce we used to encrypt
 decrypted_message = secret_box.decrypt(nonce, ciphertext)
 #=> "..."
 
@@ -68,7 +68,32 @@ RbNaCl presently exposes a single AEAD cipher: [ChaCha20Poly1305](https://tools.
 ## Code Example
 
 ``` ruby
-# Coming soon!
+# generate a random secret key (or perhaps use scrypt or PBKDF2)
+key = RbNaCl::Random.random_bytes(RbNaCl::SecretBox.key_bytes)
+
+# Initialize a ChaCha20Poly1305 cipher object
+cipher = RbNaCl::AEAD::Chacha20Poly1305IETF.new(key)
+
+# First, make a nonce: A single-use value never repeated under the same key
+# The nonce isn't secret, and can be sent with the ciphertext.
+# The cipher instance has a nonce_bytes method for determining how many bytes should be in a nonce
+nonce = RbNaCl::Random.random_bytes(cipher.nonce_bytes)
+
+# Encrypt a message with ChaCha20Poly1305
+message = "..." # Message to be encrypted
+ad = ""         # Additional data sent *in the clear* to be authenticated
+ciphertext = cipher.encrypt(nonce, ad, message)
+#=> "..." # string of random looking bytes, 16 bytes longer than message.
+# The extra 16-bytes are the authenticator
+
+# Decrypt a message, passing in the same nonce and additional data we used to encrypt
+decrypted_message = cipher.decrypt(nonce, ad, ciphertext)
+#=> "..."
+
+# But if the ciphertext has been tampered with:
+cipher.decrypt(nonce, ad, corrupted_ciphertext)
+#=> RbNaCl::CryptoError exception is raised.
+# Chosen ciphertext attacks are prevented by authentication and constant-time comparisons
 ```
 
 ## Algorithm details
