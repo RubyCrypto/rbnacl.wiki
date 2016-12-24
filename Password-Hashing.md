@@ -36,7 +36,26 @@ The [Argon2](https://en.wikipedia.org/wiki/Argon2) password hashing algorithm is
 ### Code Example
 
 ```ruby
-# Coming soon!
+# Get the password somehow
+password = ...
+
+# Generate a random salt (libsodium enforces 32-byte salts)
+salt = RbNaCl::Random.random_bytes(RbNaCl::PasswordHash::SCrypt::SALTBYTES)
+
+# Argon2 CPU and memory cost parameters
+opslimit = 5
+memlimit = 7_256_678
+
+# Size of digest to compute in bytes (default 64)
+digest_size = 64
+
+digest = RbNaCl::PasswordHash.argon2(
+  password, 
+  salt,
+  opslimit,
+  memlimit,
+  digest_size
+)
 ```
 
 ## RDoc
