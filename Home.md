@@ -56,7 +56,7 @@ Miscellaneous features which can be used in conjunction with the cryptographic f
 
 * Constant-time string comparison
 
-## RDoc
+## YARD API Documentation
 
 ### Secret-Key Encryption
 
