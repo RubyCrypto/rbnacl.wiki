@@ -82,12 +82,12 @@ nonce = RbNaCl::Random.random_bytes(cipher.nonce_bytes)
 # Encrypt a message with ChaCha20Poly1305
 message = "..." # Message to be encrypted
 ad = ""         # Additional data sent *in the clear* to be authenticated
-ciphertext = cipher.encrypt(nonce, ad, message)
+ciphertext = cipher.encrypt(nonce, message, ad)
 #=> "..." # string of random looking bytes, 16 bytes longer than message.
 # The extra 16-bytes are the authenticator
 
 # Decrypt a message, passing in the same nonce and additional data we used to encrypt
-decrypted_message = cipher.decrypt(nonce, ad, ciphertext)
+decrypted_message = cipher.decrypt(nonce, ciphertext, ad)
 #=> "..."
 
 # But if the ciphertext has been tampered with:
