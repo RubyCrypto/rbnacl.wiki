@@ -11,3 +11,6 @@ Encrypted peer-to-peer web application platform for decentralized, privacy-prese
 
 ### [ruby-macaroons](https://github.com/localmed/ruby-macaroons)
 Macaroons Are Better Than Cookies! A Ruby implementation of the [Macaroons](http://macaroons.io) bearer credential format.
+
+### [jwt_nacl](https://github.com/garyf/jwt_nacl)
+A JSON Web Token (JWT) implementation using NaCl cryptography
