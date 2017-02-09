@@ -39,8 +39,8 @@ The [Argon2](https://en.wikipedia.org/wiki/Argon2) password hashing algorithm is
 # Get the password somehow
 password = ...
 
-# Generate a random salt (libsodium enforces 32-byte salts)
-salt = RbNaCl::Random.random_bytes(RbNaCl::PasswordHash::SCrypt::SALTBYTES)
+# Generate a random salt (libsodium enforces 16-byte salts)
+salt = RbNaCl::Random.random_bytes(RbNaCl::PasswordHash::Argon2::SALTBYTES)
 
 # Argon2 CPU and memory cost parameters
 opslimit = 5
