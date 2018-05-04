@@ -1,6 +1,6 @@
 * [[Frequently Asked Questions]] about RbNaCl
 * [[Projects Using RbNaCl]]
-* [[Windows Installation]]
+* [[Installing libsodium]]
 
 ## Easier-to-Use Cryptography*
 
