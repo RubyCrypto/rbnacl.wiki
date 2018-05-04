@@ -1,6 +1,6 @@
 * [[Frequently Asked Questions]] about RbNaCl
 * [[Projects Using RbNaCl]]
-* [[Installing libsodium]]
+* [[Installing libsodium]] - how to install the library RbNaCl provides FFI bindings to
 
 ## Easier-to-Use Cryptography*
 
