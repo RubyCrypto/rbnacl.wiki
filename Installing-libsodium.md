@@ -1,3 +1,5 @@
+RbNaCl is an FFI wrapper for libsodium, a portable repackaging of NaCl. You will need libsodium installed or RbNaCl will not work.
+
 This page contains information on how to install libsodium on various platforms:
 
 ## Windows
