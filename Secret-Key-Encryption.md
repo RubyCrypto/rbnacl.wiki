@@ -2,6 +2,8 @@
 
 [RbNaCl::SecretBox][secretbox] provides **authenticated secret-key encryption**.
 
+[secretbox]: http://rubydoc.info/github/cryptosphere/rbnacl/RbNaCl/SecretBoxes/XSalsa20Poly1305
+
 Think of SecretBox like a safe: you can put information inside of
 it, and anyone with the combination can open it.  Also, like any
 high security safe, any attempts to tamper with the safe or its
@@ -57,7 +59,6 @@ secret_box.open(nonce, corrupted_ciphertext)
 ## RDoc
 
 * [RbNaCl::SecretBox][secretbox] (alias to [RbNaCl::SecretBoxes::XSalsa20Poly1305][secretbox])
-[secretbox]: http://rubydoc.info/github/cryptosphere/rbnacl/RbNaCl/SecretBoxes/XSalsa20Poly1305
 
 # AEAD: ChaCha20Poly1305
 
