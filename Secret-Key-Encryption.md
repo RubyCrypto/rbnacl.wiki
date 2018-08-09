@@ -2,7 +2,7 @@
 
 [RbNaCl::SecretBox][secretbox] provides **authenticated secret-key encryption**.
 
-[secretbox]: http://rubydoc.info/github/cryptosphere/rbnacl/RbNaCl/SecretBoxes/XSalsa20Poly1305
+[secretbox]: https://rubydoc.info/github/cryptosphere/rbnacl/RbNaCl/SecretBoxes/XSalsa20Poly1305
 
 Think of SecretBox like a safe: you can put information inside of
 it, and anyone with the combination can open it.  Also, like any
@@ -53,8 +53,8 @@ secret_box.open(nonce, corrupted_ciphertext)
 ```
 
 ## Algorithm details
-* **Encryption**: [XSalsa20 stream cipher](http://en.wikipedia.org/wiki/Salsa20)
-* **Authentication**: [Poly1305 MAC](http://en.wikipedia.org/wiki/Poly1305-AES)
+* **Encryption**: [XSalsa20 stream cipher](https://en.wikipedia.org/wiki/Salsa20)
+* **Authentication**: [Poly1305 MAC](https://en.wikipedia.org/wiki/Poly1305-AES)
 
 ## RDoc
 
@@ -98,6 +98,7 @@ cipher.decrypt(nonce, ad, corrupted_ciphertext)
 ```
 
 ## Algorithm details
+
 * **Encryption**: [ChaCha20 stream cipher](https://en.wikipedia.org/wiki/Salsa20#ChaCha_variant)
 * **Authentication**: [Poly1305 MAC](http://en.wikipedia.org/wiki/Poly1305-AES)
 
@@ -106,5 +107,5 @@ cipher.decrypt(nonce, ad, corrupted_ciphertext)
 * [RbNaCl::AEAD::ChaCha20Poly1305IETF]: Preferred modern IETF-approved version of ChaCha20Poly1305
 * [RbNaCl::AEAD::ChaCha20Poly1305Legacy]: Legacy version of ChaCha20Poly1305 for interop with older systems
 
-[RbNaCl::AEAD::ChaCha20Poly1305IETF]: http://www.rubydoc.info/gems/rbnacl/RbNaCl/AEAD/ChaCha20Poly1305IETF
-[RbNaCl::AEAD::ChaCha20Poly1305Legacy]: http://www.rubydoc.info/gems/rbnacl/RbNaCl/AEAD/ChaCha20Poly1305Legacy
+[RbNaCl::AEAD::ChaCha20Poly1305IETF]: https://rubydoc.info/gems/rbnacl/RbNaCl/AEAD/ChaCha20Poly1305IETF
+[RbNaCl::AEAD::ChaCha20Poly1305Legacy]: https://rubydoc.info/gems/rbnacl/RbNaCl/AEAD/ChaCha20Poly1305Legacy
