@@ -5,8 +5,8 @@ This page contains information on how to install libsodium on various platforms.
 ## Windows
 
 * Visit https://download.libsodium.org/libsodium/releases/
-* Downloaded latest pre-built binary e.g. `libsodium-1.0.16-msvc.zip`
-* Extract the `.zip` file and locate an appropriate DLL file, e.g. `libsodium-1.0.16-msvc\x64\Release\v141\dynamic\libsodium.dll`
+* Downloaded latest pre-built binary e.g. `libsodium-1.0.18-msvc.zip`
+* Extract the `.zip` file and locate an appropriate DLL file, e.g. `libsodium-1.0.18-msvc\libsodium\x64\Release\v142\dynamic\libsodium.dll`
 * Copy `libsodium.dll` to `C:\Windows\System32\sodium.dll`
 
 ## OS X
