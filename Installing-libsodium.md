@@ -32,3 +32,7 @@ NOTE: [packages for other Debian releases are available](https://packages.debian
 ### Ubuntu (xenial 16.04 LTS)
 
 * `apt-get install libsodium18`
+
+### Ubuntu (bionic 18.04 LTS)
+
+* `apt-get install libsodium23`
