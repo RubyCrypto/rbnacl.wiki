@@ -16,7 +16,7 @@ authentic.
 # Generate a new random signing key
 signing_key = RbNaCl::SigningKey.generate
 
-# Serialize key to bytestring for future use - load using RbNaCl::SigningKey.new(bytes)
+# Serialize key to bytestring - load using RbNaCl::SigningKey.new(bytes)
 signing_key.to_s
 
 # Sign a message with the signing key
