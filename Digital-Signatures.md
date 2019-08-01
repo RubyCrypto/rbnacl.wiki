@@ -19,7 +19,7 @@ signing_key = RbNaCl::SigningKey.generate
 # Serialize the signing key to a string and save it for future use
 signing_key.to_s
 
-# Sign a message with the signing key
+# Sign a message with the signing key (use RbNaCl::SigningKey.new to load it again)
 signature = signing_key.sign(message)
 
 # Obtain the verify key for a given signing key
