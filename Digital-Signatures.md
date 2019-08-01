@@ -1,3 +1,8 @@
+*NOTE: if all you need are Ed25519 digital signatures, consider the
+[ed25519 gem](https://github.com/crypto-rb/ed25519)
+instead which does not require libsodium as a dependency but still
+works on CRuby and JRuby*
+
 In the real world, signatures help uniquely identify people because
 everyone's signature is unique. Digital signatures work similarly in
 that they are unique to holders of a private key, but unlike real
