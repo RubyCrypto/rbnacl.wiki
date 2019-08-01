@@ -16,10 +16,10 @@ authentic.
 # Generate a new random signing key
 signing_key = RbNaCl::SigningKey.generate
 
-# Serialize the signing key to a string and save it for future use
+# Serialize key to a string for future use (use RbNaCl::SigningKey.new to load it again)
 signing_key.to_s
 
-# Sign a message with the signing key (use RbNaCl::SigningKey.new to load it again)
+# Sign a message with the signing key
 signature = signing_key.sign(message)
 
 # Obtain the verify key for a given signing key
